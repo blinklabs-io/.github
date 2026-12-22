@@ -1,0 +1,50 @@
+name: Update organization profile
+
+on:
+  schedule:
+    - cron: "17 6 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: update-organization-profile
+  cancel-in-progress: true
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+
+    steps:
+      - name: Check out profile repository
+        uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4.4.0
+
+      - name: Set up Node.js
+        uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020 # v4.4.0
+        with:
+          node-version: 24
+
+      - name: Test profile generator
+        run: node --test scripts/update-profile.test.mjs
+
+      - name: Generate public activity dashboard
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          PROFILE_ORG: blinklabs-io
+        run: node scripts/update-profile.mjs
+
+      - name: Commit updated profile
+        run: |
+          if git diff --quiet; then
+            echo "Profile data has not changed."
+            exit 0
+          fi
+
+          git diff --check
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add profile/README.md profile/assets profile/data/activity.json
+          git commit --signoff -m "chore(profile): refresh public activity"
+          git push

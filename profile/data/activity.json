@@ -1,0 +1,1970 @@
+{
+  "generatedAt": "2026-12-22T14:24:56.218Z",
+  "window": {
+    "weeks": 12,
+    "start": "2026-10-04",
+    "end": "2026-12-22"
+  },
+  "inclusion": {
+    "repositories": "Public, non-fork, non-archived, non-empty repositories; .github is excluded",
+    "activity": "Default-branch weekly contributor statistics reported by GitHub",
+    "contributors": "Automation accounts are included in project totals and excluded from the human leaderboard",
+    "lineMetrics": "GitHub omits additions and deletions for repositories with 10,000 or more commits; organization line totals are unavailable if any included repository reaches that threshold"
+  },
+  "lineMetrics": {
+    "complete": true,
+    "unavailableForRepositories": []
+  },
+  "summary": {
+    "publicProjects": 75,
+    "activeProjects": 74,
+    "contributors": 23,
+    "commits": 5244,
+    "additions": 3738144,
+    "deletions": 696159,
+    "linesChanged": 4434303,
+    "stars": 485
+  },
+  "weeks": [
+    {
+      "start": "2026-10-04",
+      "additions": 302845,
+      "deletions": 54670,
+      "commits": 370
+    },
+    {
+      "start": "2026-10-11",
+      "additions": 327823,
+      "deletions": 42626,
+      "commits": 374
+    },
+    {
+      "start": "2026-10-18",
+      "additions": 198983,
+      "deletions": 31011,
+      "commits": 470
+    },
+    {
+      "start": "2026-10-25",
+      "additions": 308691,
+      "deletions": 23408,
+      "commits": 497
+    },
+    {
+      "start": "2026-11-01",
+      "additions": 332371,
+      "deletions": 79609,
+      "commits": 614
+    },
+    {
+      "start": "2026-11-08",
+      "additions": 312374,
+      "deletions": 48110,
+      "commits": 399
+    },
+    {
+      "start": "2026-11-15",
+      "additions": 722443,
+      "deletions": 53614,
+      "commits": 394
+    },
+    {
+      "start": "2026-11-22",
+      "additions": 627580,
+      "deletions": 250044,
+      "commits": 543
+    },
+    {
+      "start": "2026-11-29",
+      "additions": 260330,
+      "deletions": 79713,
+      "commits": 476
+    },
+    {
+      "start": "2026-12-06",
+      "additions": 172808,
+      "deletions": 13713,
+      "commits": 430
+    },
+    {
+      "start": "2026-12-13",
+      "additions": 127687,
+      "deletions": 14361,
+      "commits": 495
+    },
+    {
+      "start": "2026-12-20",
+      "additions": 44209,
+      "deletions": 5280,
+      "commits": 182
+    }
+  ],
+  "languages": [
+    {
+      "name": "Go",
+      "repositories": 35
+    },
+    {
+      "name": "Dockerfile",
+      "repositories": 12
+    },
+    {
+      "name": "Shell",
+      "repositories": 7
+    },
+    {
+      "name": "Rust",
+      "repositories": 4
+    },
+    {
+      "name": "TypeScript",
+      "repositories": 4
+    },
+    {
+      "name": "Python",
+      "repositories": 3
+    },
+    {
+      "name": "Aiken",
+      "repositories": 2
+    },
+    {
+      "name": "C++",
+      "repositories": 1
+    },
+    {
+      "name": "Go Template",
+      "repositories": 1
+    },
+    {
+      "name": "HCL",
+      "repositories": 1
+    },
+    {
+      "name": "HTML",
+      "repositories": 1
+    },
+    {
+      "name": "Jinja",
+      "repositories": 1
+    },
+    {
+      "name": "Makefile",
+      "repositories": 1
+    },
+    {
+      "name": "Other",
+      "repositories": 1
+    },
+    {
+      "name": "Ruby",
+      "repositories": 1
+    }
+  ],
+  "topRepositories": [
+    {
+      "name": "dingo",
+      "url": "https://github.com/blinklabs-io/dingo",
+      "language": "Go",
+      "stars": 51,
+      "forks": 19,
+      "lineMetricsComplete": true,
+      "additions": 1576988,
+      "deletions": 507726,
+      "commits": 1796
+    },
+    {
+      "name": "gouroboros",
+      "url": "https://github.com/blinklabs-io/gouroboros",
+      "language": "Go",
+      "stars": 81,
+      "forks": 40,
+      "lineMetricsComplete": true,
+      "additions": 233557,
+      "deletions": 39230,
+      "commits": 484
+    },
+    {
+      "name": "bursa",
+      "url": "https://github.com/blinklabs-io/bursa",
+      "language": "Go",
+      "stars": 10,
+      "forks": 8,
+      "lineMetricsComplete": true,
+      "additions": 219996,
+      "deletions": 31483,
+      "commits": 354
+    },
+    {
+      "name": "docs",
+      "url": "https://github.com/blinklabs-io/docs",
+      "language": "TypeScript",
+      "stars": 1,
+      "forks": 2,
+      "lineMetricsComplete": true,
+      "additions": 84068,
+      "deletions": 10434,
+      "commits": 258
+    },
+    {
+      "name": "dingo-operator",
+      "url": "https://github.com/blinklabs-io/dingo-operator",
+      "language": "Go",
+      "stars": 2,
+      "forks": 0,
+      "lineMetricsComplete": true,
+      "additions": 66241,
+      "deletions": 5118,
+      "commits": 138
+    },
+    {
+      "name": "adder",
+      "url": "https://github.com/blinklabs-io/adder",
+      "language": "Go",
+      "stars": 43,
+      "forks": 12,
+      "lineMetricsComplete": true,
+      "additions": 48295,
+      "deletions": 7336,
+      "commits": 133
+    },
+    {
+      "name": "helm-charts",
+      "url": "https://github.com/blinklabs-io/helm-charts",
+      "language": "Python",
+      "stars": 4,
+      "forks": 3,
+      "lineMetricsComplete": true,
+      "additions": 15077,
+      "deletions": 2330,
+      "commits": 131
+    },
+    {
+      "name": "ansible-cardano",
+      "url": "https://github.com/blinklabs-io/ansible-cardano",
+      "language": "Jinja",
+      "stars": 5,
+      "forks": 0,
+      "lineMetricsComplete": true,
+      "additions": 485,
+      "deletions": 432,
+      "commits": 121
+    },
+    {
+      "name": "demo",
+      "url": "https://github.com/blinklabs-io/demo",
+      "language": "TypeScript",
+      "stars": 0,
+      "forks": 2,
+      "lineMetricsComplete": true,
+      "additions": 123678,
+      "deletions": 42349,
+      "commits": 113
+    },
+    {
+      "name": "gompact",
+      "url": "https://github.com/blinklabs-io/gompact",
+      "language": "Go",
+      "stars": 0,
+      "forks": 0,
+      "lineMetricsComplete": true,
+      "additions": 45338,
+      "deletions": 840,
+      "commits": 100
+    },
+    {
+      "name": "actions",
+      "url": "https://github.com/blinklabs-io/actions",
+      "language": "Go",
+      "stars": 0,
+      "forks": 0,
+      "lineMetricsComplete": true,
+      "additions": 21059,
+      "deletions": 4120,
+      "commits": 99
+    },
+    {
+      "name": "cardano-up-packages",
+      "url": "https://github.com/blinklabs-io/cardano-up-packages",
+      "language": "Shell",
+      "stars": 0,
+      "forks": 1,
+      "lineMetricsComplete": true,
+      "additions": 6235,
+      "deletions": 419,
+      "commits": 98
+    },
+    {
+      "name": "plutigo",
+      "url": "https://github.com/blinklabs-io/plutigo",
+      "language": "Go",
+      "stars": 38,
+      "forks": 6,
+      "lineMetricsComplete": true,
+      "additions": 59444,
+      "deletions": 14181,
+      "commits": 94
+    },
+    {
+      "name": "ouroboros-mock",
+      "url": "https://github.com/blinklabs-io/ouroboros-mock",
+      "language": "Go",
+      "stars": 2,
+      "forks": 4,
+      "lineMetricsComplete": true,
+      "additions": 74557,
+      "deletions": 2756,
+      "commits": 62
+    },
+    {
+      "name": "cardano-compose-stacks",
+      "url": "https://github.com/blinklabs-io/cardano-compose-stacks",
+      "language": "Go",
+      "stars": 8,
+      "forks": 0,
+      "lineMetricsComplete": true,
+      "additions": 12893,
+      "deletions": 682,
+      "commits": 53
+    },
+    {
+      "name": "vpn-indexer",
+      "url": "https://github.com/blinklabs-io/vpn-indexer",
+      "language": "Go",
+      "stars": 1,
+      "forks": 1,
+      "lineMetricsComplete": true,
+      "additions": 800,
+      "deletions": 680,
+      "commits": 52
+    },
+    {
+      "name": "homebrew-cardano",
+      "url": "https://github.com/blinklabs-io/homebrew-cardano",
+      "language": "Ruby",
+      "stars": 0,
+      "forks": 0,
+      "lineMetricsComplete": true,
+      "additions": 227,
+      "deletions": 141,
+      "commits": 52
+    },
+    {
+      "name": "cardano-plutus-vm-benchmark",
+      "url": "https://github.com/blinklabs-io/cardano-plutus-vm-benchmark",
+      "language": "HTML",
+      "stars": 1,
+      "forks": 0,
+      "lineMetricsComplete": true,
+      "additions": 1026439,
+      "deletions": 9492,
+      "commits": 51
+    },
+    {
+      "name": "shai",
+      "url": "https://github.com/blinklabs-io/shai",
+      "language": "Go",
+      "stars": 2,
+      "forks": 1,
+      "lineMetricsComplete": true,
+      "additions": 10824,
+      "deletions": 491,
+      "commits": 49
+    },
+    {
+      "name": "nview",
+      "url": "https://github.com/blinklabs-io/nview",
+      "language": "Go",
+      "stars": 40,
+      "forks": 5,
+      "lineMetricsComplete": true,
+      "additions": 14001,
+      "deletions": 1383,
+      "commits": 48
+    },
+    {
+      "name": "cardano-txpump",
+      "url": "https://github.com/blinklabs-io/cardano-txpump",
+      "language": "Go",
+      "stars": 1,
+      "forks": 0,
+      "lineMetricsComplete": true,
+      "additions": 12007,
+      "deletions": 450,
+      "commits": 46
+    },
+    {
+      "name": "cardano-up",
+      "url": "https://github.com/blinklabs-io/cardano-up",
+      "language": "Go",
+      "stars": 25,
+      "forks": 5,
+      "lineMetricsComplete": true,
+      "additions": 4356,
+      "deletions": 764,
+      "commits": 46
+    },
+    {
+      "name": "tx-submit-api-mirror",
+      "url": "https://github.com/blinklabs-io/tx-submit-api-mirror",
+      "language": "Go",
+      "stars": 4,
+      "forks": 0,
+      "lineMetricsComplete": true,
+      "additions": 2724,
+      "deletions": 507,
+      "commits": 40
+    },
+    {
+      "name": "dingoctl",
+      "url": "https://github.com/blinklabs-io/dingoctl",
+      "language": "Go",
+      "stars": 1,
+      "forks": 1,
+      "lineMetricsComplete": true,
+      "additions": 1759,
+      "deletions": 141,
+      "commits": 36
+    },
+    {
+      "name": "cardano-models",
+      "url": "https://github.com/blinklabs-io/cardano-models",
+      "language": "Go",
+      "stars": 4,
+      "forks": 2,
+      "lineMetricsComplete": true,
+      "additions": 1959,
+      "deletions": 204,
+      "commits": 35
+    },
+    {
+      "name": "cdnsd",
+      "url": "https://github.com/blinklabs-io/cdnsd",
+      "language": "Go",
+      "stars": 11,
+      "forks": 3,
+      "lineMetricsComplete": true,
+      "additions": 711,
+      "deletions": 345,
+      "commits": 33
+    },
+    {
+      "name": "bluefin",
+      "url": "https://github.com/blinklabs-io/bluefin",
+      "language": "Go",
+      "stars": 20,
+      "forks": 7,
+      "lineMetricsComplete": true,
+      "additions": 493,
+      "deletions": 331,
+      "commits": 32
+    },
+    {
+      "name": "tx-submit-api",
+      "url": "https://github.com/blinklabs-io/tx-submit-api",
+      "language": "Go",
+      "stars": 16,
+      "forks": 2,
+      "lineMetricsComplete": true,
+      "additions": 393,
+      "deletions": 195,
+      "commits": 32
+    },
+    {
+      "name": "dns-frontend",
+      "url": "https://github.com/blinklabs-io/dns-frontend",
+      "language": "TypeScript",
+      "stars": 1,
+      "forks": 0,
+      "lineMetricsComplete": true,
+      "additions": 2103,
+      "deletions": 1691,
+      "commits": 31
+    },
+    {
+      "name": "dmq-lib",
+      "url": "https://github.com/blinklabs-io/dmq-lib",
+      "language": "Go",
+      "stars": 1,
+      "forks": 1,
+      "lineMetricsComplete": true,
+      "additions": 1355,
+      "deletions": 346,
+      "commits": 30
+    },
+    {
+      "name": "txtop",
+      "url": "https://github.com/blinklabs-io/txtop",
+      "language": "Go",
+      "stars": 25,
+      "forks": 6,
+      "lineMetricsComplete": true,
+      "additions": 205,
+      "deletions": 167,
+      "commits": 30
+    },
+    {
+      "name": "merkle-patricia-forestry",
+      "url": "https://github.com/blinklabs-io/merkle-patricia-forestry",
+      "language": "Go",
+      "stars": 3,
+      "forks": 6,
+      "lineMetricsComplete": true,
+      "additions": 638,
+      "deletions": 168,
+      "commits": 29
+    },
+    {
+      "name": "docker-cardano-configs",
+      "url": "https://github.com/blinklabs-io/docker-cardano-configs",
+      "language": "Shell",
+      "stars": 2,
+      "forks": 1,
+      "lineMetricsComplete": true,
+      "additions": 7715,
+      "deletions": 3982,
+      "commits": 27
+    },
+    {
+      "name": "handshake-node",
+      "url": "https://github.com/blinklabs-io/handshake-node",
+      "language": "Go",
+      "stars": 5,
+      "forks": 0,
+      "lineMetricsComplete": true,
+      "additions": 249,
+      "deletions": 350,
+      "commits": 26
+    },
+    {
+      "name": "bark",
+      "url": "https://github.com/blinklabs-io/bark",
+      "language": "Go",
+      "stars": 1,
+      "forks": 1,
+      "lineMetricsComplete": true,
+      "additions": 5770,
+      "deletions": 481,
+      "commits": 25
+    },
+    {
+      "name": "go-scls",
+      "url": "https://github.com/blinklabs-io/go-scls",
+      "language": "Go",
+      "stars": 2,
+      "forks": 0,
+      "lineMetricsComplete": true,
+      "additions": 6144,
+      "deletions": 456,
+      "commits": 23
+    },
+    {
+      "name": "buidler-fest-2024-workshop",
+      "url": "https://github.com/blinklabs-io/buidler-fest-2024-workshop",
+      "language": "Go",
+      "stars": 2,
+      "forks": 1,
+      "lineMetricsComplete": true,
+      "additions": 393,
+      "deletions": 430,
+      "commits": 22
+    },
+    {
+      "name": "docker-cardano-node",
+      "url": "https://github.com/blinklabs-io/docker-cardano-node",
+      "language": "Shell",
+      "stars": 38,
+      "forks": 11,
+      "lineMetricsComplete": true,
+      "additions": 71,
+      "deletions": 45,
+      "commits": 22
+    },
+    {
+      "name": "docker-mithril-signer",
+      "url": "https://github.com/blinklabs-io/docker-mithril-signer",
+      "language": "Dockerfile",
+      "stars": 1,
+      "forks": 0,
+      "lineMetricsComplete": true,
+      "additions": 48,
+      "deletions": 40,
+      "commits": 22
+    },
+    {
+      "name": "go-bip39",
+      "url": "https://github.com/blinklabs-io/go-bip39",
+      "language": "Go",
+      "stars": 1,
+      "forks": 1,
+      "lineMetricsComplete": true,
+      "additions": 440,
+      "deletions": 55,
+      "commits": 21
+    },
+    {
+      "name": "shared-actions",
+      "url": "https://github.com/blinklabs-io/shared-actions",
+      "language": "Go",
+      "stars": 0,
+      "forks": 0,
+      "lineMetricsComplete": true,
+      "additions": 23410,
+      "deletions": 886,
+      "commits": 20
+    },
+    {
+      "name": "docker-wireguard",
+      "url": "https://github.com/blinklabs-io/docker-wireguard",
+      "language": "Go",
+      "stars": 0,
+      "forks": 0,
+      "lineMetricsComplete": true,
+      "additions": 77,
+      "deletions": 57,
+      "commits": 20
+    },
+    {
+      "name": "cardano-mithril-stm",
+      "url": "https://github.com/blinklabs-io/cardano-mithril-stm",
+      "language": "Go",
+      "stars": 1,
+      "forks": 0,
+      "lineMetricsComplete": true,
+      "additions": 9001,
+      "deletions": 178,
+      "commits": 17
+    },
+    {
+      "name": "docker-mithril-client",
+      "url": "https://github.com/blinklabs-io/docker-mithril-client",
+      "language": "Dockerfile",
+      "stars": 1,
+      "forks": 0,
+      "lineMetricsComplete": true,
+      "additions": 51,
+      "deletions": 30,
+      "commits": 17
+    },
+    {
+      "name": "docker-ogmios",
+      "url": "https://github.com/blinklabs-io/docker-ogmios",
+      "language": "Dockerfile",
+      "stars": 0,
+      "forks": 0,
+      "lineMetricsComplete": true,
+      "additions": 33,
+      "deletions": 29,
+      "commits": 17
+    },
+    {
+      "name": "docker-hydra-node",
+      "url": "https://github.com/blinklabs-io/docker-hydra-node",
+      "language": "Dockerfile",
+      "stars": 0,
+      "forks": 0,
+      "lineMetricsComplete": true,
+      "additions": 31,
+      "deletions": 28,
+      "commits": 17
+    },
+    {
+      "name": "terraform-modules",
+      "url": "https://github.com/blinklabs-io/terraform-modules",
+      "language": "HCL",
+      "stars": 0,
+      "forks": 0,
+      "lineMetricsComplete": true,
+      "additions": 1879,
+      "deletions": 107,
+      "commits": 16
+    },
+    {
+      "name": "docker-kupo",
+      "url": "https://github.com/blinklabs-io/docker-kupo",
+      "language": "Shell",
+      "stars": 0,
+      "forks": 0,
+      "lineMetricsComplete": true,
+      "additions": 30,
+      "deletions": 27,
+      "commits": 16
+    },
+    {
+      "name": "docker-cardano-cli",
+      "url": "https://github.com/blinklabs-io/docker-cardano-cli",
+      "language": "Dockerfile",
+      "stars": 2,
+      "forks": 0,
+      "lineMetricsComplete": true,
+      "additions": 236,
+      "deletions": 29,
+      "commits": 15
+    },
+    {
+      "name": "buidler-fest-2026-signup",
+      "url": "https://github.com/blinklabs-io/buidler-fest-2026-signup",
+      "language": "Go",
+      "stars": 1,
+      "forks": 1,
+      "lineMetricsComplete": true,
+      "additions": 68,
+      "deletions": 43,
+      "commits": 15
+    },
+    {
+      "name": "docker-cardano-wallet",
+      "url": "https://github.com/blinklabs-io/docker-cardano-wallet",
+      "language": "Dockerfile",
+      "stars": 2,
+      "forks": 0,
+      "lineMetricsComplete": true,
+      "additions": 29,
+      "deletions": 26,
+      "commits": 15
+    },
+    {
+      "name": "vpn-frontend",
+      "url": "https://github.com/blinklabs-io/vpn-frontend",
+      "language": "TypeScript",
+      "stars": 1,
+      "forks": 1,
+      "lineMetricsComplete": true,
+      "additions": 701,
+      "deletions": 1129,
+      "commits": 14
+    },
+    {
+      "name": "docker-cardano-db-sync",
+      "url": "https://github.com/blinklabs-io/docker-cardano-db-sync",
+      "language": "Dockerfile",
+      "stars": 3,
+      "forks": 5,
+      "lineMetricsComplete": true,
+      "additions": 47,
+      "deletions": 26,
+      "commits": 14
+    },
+    {
+      "name": "docker-go",
+      "url": "https://github.com/blinklabs-io/docker-go",
+      "language": "Dockerfile",
+      "stars": 1,
+      "forks": 0,
+      "lineMetricsComplete": true,
+      "additions": 27,
+      "deletions": 24,
+      "commits": 13
+    },
+    {
+      "name": "treasury-proposal",
+      "url": "https://github.com/blinklabs-io/treasury-proposal",
+      "language": "Shell",
+      "stars": 2,
+      "forks": 1,
+      "lineMetricsComplete": true,
+      "additions": 1099,
+      "deletions": 168,
+      "commits": 12
+    },
+    {
+      "name": "dns-cli",
+      "url": "https://github.com/blinklabs-io/dns-cli",
+      "language": "Go",
+      "stars": 1,
+      "forks": 0,
+      "lineMetricsComplete": true,
+      "additions": 258,
+      "deletions": 275,
+      "commits": 12
+    },
+    {
+      "name": "docker-minio",
+      "url": "https://github.com/blinklabs-io/docker-minio",
+      "language": "Dockerfile",
+      "stars": 0,
+      "forks": 1,
+      "lineMetricsComplete": true,
+      "additions": 36,
+      "deletions": 13,
+      "commits": 11
+    },
+    {
+      "name": "docker-parity-subkey",
+      "url": "https://github.com/blinklabs-io/docker-parity-subkey",
+      "language": "Dockerfile",
+      "stars": 1,
+      "forks": 0,
+      "lineMetricsComplete": true,
+      "additions": 33,
+      "deletions": 22,
+      "commits": 11
+    },
+    {
+      "name": "docker-haskell",
+      "url": "https://github.com/blinklabs-io/docker-haskell",
+      "language": "Dockerfile",
+      "stars": 0,
+      "forks": 0,
+      "lineMetricsComplete": true,
+      "additions": 27,
+      "deletions": 23,
+      "commits": 11
+    },
+    {
+      "name": "docker-openvpn",
+      "url": "https://github.com/blinklabs-io/docker-openvpn",
+      "language": "Shell",
+      "stars": 1,
+      "forks": 0,
+      "lineMetricsComplete": true,
+      "additions": 24,
+      "deletions": 24,
+      "commits": 10
+    },
+    {
+      "name": "demeter-ext-cardano-kupo",
+      "url": "https://github.com/blinklabs-io/demeter-ext-cardano-kupo",
+      "language": "Rust",
+      "stars": 0,
+      "forks": 0,
+      "lineMetricsComplete": true,
+      "additions": 992,
+      "deletions": 128,
+      "commits": 7
+    },
+    {
+      "name": "sign-test",
+      "url": "https://github.com/blinklabs-io/sign-test",
+      "language": "Makefile",
+      "stars": 0,
+      "forks": 0,
+      "lineMetricsComplete": true,
+      "additions": 49,
+      "deletions": 6,
+      "commits": 7
+    },
+    {
+      "name": "dns-protocol",
+      "url": "https://github.com/blinklabs-io/dns-protocol",
+      "language": "Go",
+      "stars": 0,
+      "forks": 0,
+      "lineMetricsComplete": true,
+      "additions": 4807,
+      "deletions": 12,
+      "commits": 6
+    },
+    {
+      "name": "adder-mobile",
+      "url": "https://github.com/blinklabs-io/adder-mobile",
+      "language": "C++",
+      "stars": 1,
+      "forks": 0,
+      "lineMetricsComplete": true,
+      "additions": 18,
+      "deletions": 8,
+      "commits": 6
+    },
+    {
+      "name": "vpn-infrastructure",
+      "url": "https://github.com/blinklabs-io/vpn-infrastructure",
+      "language": "Go Template",
+      "stars": 3,
+      "forks": 0,
+      "lineMetricsComplete": true,
+      "additions": 8,
+      "deletions": 5,
+      "commits": 6
+    },
+    {
+      "name": "handshake-prometheus-exporter",
+      "url": "https://github.com/blinklabs-io/handshake-prometheus-exporter",
+      "language": "Python",
+      "stars": 1,
+      "forks": 0,
+      "lineMetricsComplete": true,
+      "additions": 22,
+      "deletions": 31,
+      "commits": 4
+    },
+    {
+      "name": "dingo-plugins",
+      "url": "https://github.com/blinklabs-io/dingo-plugins",
+      "language": "Shell",
+      "stars": 0,
+      "forks": 0,
+      "lineMetricsComplete": true,
+      "additions": 1303,
+      "deletions": 3,
+      "commits": 3
+    },
+    {
+      "name": "docker-template",
+      "url": "https://github.com/blinklabs-io/docker-template",
+      "language": "Dockerfile",
+      "stars": 0,
+      "forks": 0,
+      "lineMetricsComplete": true,
+      "additions": 14,
+      "deletions": 2,
+      "commits": 3
+    },
+    {
+      "name": "cardano-dns",
+      "url": "https://github.com/blinklabs-io/cardano-dns",
+      "language": "Python",
+      "stars": 7,
+      "forks": 0,
+      "lineMetricsComplete": true,
+      "additions": 5,
+      "deletions": 2,
+      "commits": 3
+    },
+    {
+      "name": "dns-contracts",
+      "url": "https://github.com/blinklabs-io/dns-contracts",
+      "language": "Aiken",
+      "stars": 2,
+      "forks": 0,
+      "lineMetricsComplete": true,
+      "additions": 5,
+      "deletions": 2,
+      "commits": 3
+    },
+    {
+      "name": "metadata",
+      "url": "https://github.com/blinklabs-io/metadata",
+      "language": null,
+      "stars": 0,
+      "forks": 0,
+      "lineMetricsComplete": true,
+      "additions": 5,
+      "deletions": 2,
+      "commits": 3
+    },
+    {
+      "name": "vpn-contracts",
+      "url": "https://github.com/blinklabs-io/vpn-contracts",
+      "language": "Aiken",
+      "stars": 1,
+      "forks": 0,
+      "lineMetricsComplete": true,
+      "additions": 5,
+      "deletions": 2,
+      "commits": 3
+    },
+    {
+      "name": "demeter-ext-cardano-ogmios",
+      "url": "https://github.com/blinklabs-io/demeter-ext-cardano-ogmios",
+      "language": "Rust",
+      "stars": 0,
+      "forks": 0,
+      "lineMetricsComplete": true,
+      "additions": 4067,
+      "deletions": 39,
+      "commits": 2
+    },
+    {
+      "name": "demeter-ext-cardano-blockfrost",
+      "url": "https://github.com/blinklabs-io/demeter-ext-cardano-blockfrost",
+      "language": "Rust",
+      "stars": 0,
+      "forks": 0,
+      "lineMetricsComplete": true,
+      "additions": 12,
+      "deletions": 2,
+      "commits": 1
+    }
+  ],
+  "topContributors": [
+    {
+      "login": "wolf31o2",
+      "url": "https://github.com/wolf31o2",
+      "commits": 1741,
+      "additions": 2223999,
+      "deletions": 488374
+    },
+    {
+      "login": "wcatz",
+      "url": "https://github.com/wcatz",
+      "commits": 401,
+      "additions": 270465,
+      "deletions": 16129
+    },
+    {
+      "login": "chrisguiney",
+      "url": "https://github.com/chrisguiney",
+      "commits": 342,
+      "additions": 253463,
+      "deletions": 19606
+    },
+    {
+      "login": "arepala-uml",
+      "url": "https://github.com/arepala-uml",
+      "commits": 325,
+      "additions": 176341,
+      "deletions": 21830
+    },
+    {
+      "login": "cryptodj413",
+      "url": "https://github.com/cryptodj413",
+      "commits": 237,
+      "additions": 160640,
+      "deletions": 16543
+    },
+    {
+      "login": "verbotenj",
+      "url": "https://github.com/verbotenj",
+      "commits": 160,
+      "additions": 88497,
+      "deletions": 13617
+    },
+    {
+      "login": "jtranq",
+      "url": "https://github.com/jtranq",
+      "commits": 22,
+      "additions": 12189,
+      "deletions": 938
+    },
+    {
+      "login": "jkawan",
+      "url": "https://github.com/jkawan",
+      "commits": 12,
+      "additions": 3873,
+      "deletions": 161
+    },
+    {
+      "login": "JaeBrianLee",
+      "url": "https://github.com/JaeBrianLee",
+      "commits": 8,
+      "additions": 14516,
+      "deletions": 11282
+    },
+    {
+      "login": "scarmuega",
+      "url": "https://github.com/scarmuega",
+      "commits": 6,
+      "additions": 4402,
+      "deletions": 88
+    },
+    {
+      "login": "tripura-repalle",
+      "url": "https://github.com/tripura-repalle",
+      "commits": 6,
+      "additions": 1189,
+      "deletions": 60
+    },
+    {
+      "login": "EarnCoinPool",
+      "url": "https://github.com/EarnCoinPool",
+      "commits": 5,
+      "additions": 797,
+      "deletions": 33
+    },
+    {
+      "login": "GeekyKartikey",
+      "url": "https://github.com/GeekyKartikey",
+      "commits": 4,
+      "additions": 176,
+      "deletions": 93
+    },
+    {
+      "login": "AndrewWestberg",
+      "url": "https://github.com/AndrewWestberg",
+      "commits": 3,
+      "additions": 31887,
+      "deletions": 6257
+    },
+    {
+      "login": "JaeBrian",
+      "url": "https://github.com/JaeBrian",
+      "commits": 2,
+      "additions": 12371,
+      "deletions": 10361
+    },
+    {
+      "login": "b-yap",
+      "url": "https://github.com/b-yap",
+      "commits": 1,
+      "additions": 2257,
+      "deletions": 20
+    },
+    {
+      "login": "Nichokas",
+      "url": "https://github.com/Nichokas",
+      "commits": 1,
+      "additions": 193,
+      "deletions": 12
+    },
+    {
+      "login": "Quantumplation",
+      "url": "https://github.com/Quantumplation",
+      "commits": 1,
+      "additions": 192,
+      "deletions": 0
+    },
+    {
+      "login": "musik-c",
+      "url": "https://github.com/musik-c",
+      "commits": 1,
+      "additions": 179,
+      "deletions": 36
+    },
+    {
+      "login": "sb123sb123",
+      "url": "https://github.com/sb123sb123",
+      "commits": 1,
+      "additions": 170,
+      "deletions": 4
+    },
+    {
+      "login": "Muhtasim-Munif-Fahim",
+      "url": "https://github.com/Muhtasim-Munif-Fahim",
+      "commits": 1,
+      "additions": 56,
+      "deletions": 13
+    },
+    {
+      "login": "Beehtrix",
+      "url": "https://github.com/Beehtrix",
+      "commits": 1,
+      "additions": 38,
+      "deletions": 0
+    },
+    {
+      "login": "rodrigomd94",
+      "url": "https://github.com/rodrigomd94",
+      "commits": 1,
+      "additions": 21,
+      "deletions": 33
+    }
+  ],
+  "repositories": [
+    {
+      "name": "actions",
+      "url": "https://github.com/blinklabs-io/actions",
+      "language": "Go",
+      "stars": 0,
+      "forks": 0,
+      "lineMetricsComplete": true,
+      "additions": 21059,
+      "deletions": 4120,
+      "commits": 99
+    },
+    {
+      "name": "adder",
+      "url": "https://github.com/blinklabs-io/adder",
+      "language": "Go",
+      "stars": 43,
+      "forks": 12,
+      "lineMetricsComplete": true,
+      "additions": 48295,
+      "deletions": 7336,
+      "commits": 133
+    },
+    {
+      "name": "adder-mobile",
+      "url": "https://github.com/blinklabs-io/adder-mobile",
+      "language": "C++",
+      "stars": 1,
+      "forks": 0,
+      "lineMetricsComplete": true,
+      "additions": 18,
+      "deletions": 8,
+      "commits": 6
+    },
+    {
+      "name": "ansible-cardano",
+      "url": "https://github.com/blinklabs-io/ansible-cardano",
+      "language": "Jinja",
+      "stars": 5,
+      "forks": 0,
+      "lineMetricsComplete": true,
+      "additions": 485,
+      "deletions": 432,
+      "commits": 121
+    },
+    {
+      "name": "bark",
+      "url": "https://github.com/blinklabs-io/bark",
+      "language": "Go",
+      "stars": 1,
+      "forks": 1,
+      "lineMetricsComplete": true,
+      "additions": 5770,
+      "deletions": 481,
+      "commits": 25
+    },
+    {
+      "name": "bluefin",
+      "url": "https://github.com/blinklabs-io/bluefin",
+      "language": "Go",
+      "stars": 20,
+      "forks": 7,
+      "lineMetricsComplete": true,
+      "additions": 493,
+      "deletions": 331,
+      "commits": 32
+    },
+    {
+      "name": "buidler-fest-2024-workshop",
+      "url": "https://github.com/blinklabs-io/buidler-fest-2024-workshop",
+      "language": "Go",
+      "stars": 2,
+      "forks": 1,
+      "lineMetricsComplete": true,
+      "additions": 393,
+      "deletions": 430,
+      "commits": 22
+    },
+    {
+      "name": "buidler-fest-2026-signup",
+      "url": "https://github.com/blinklabs-io/buidler-fest-2026-signup",
+      "language": "Go",
+      "stars": 1,
+      "forks": 1,
+      "lineMetricsComplete": true,
+      "additions": 68,
+      "deletions": 43,
+      "commits": 15
+    },
+    {
+      "name": "bursa",
+      "url": "https://github.com/blinklabs-io/bursa",
+      "language": "Go",
+      "stars": 10,
+      "forks": 8,
+      "lineMetricsComplete": true,
+      "additions": 219996,
+      "deletions": 31483,
+      "commits": 354
+    },
+    {
+      "name": "cardano-compose-stacks",
+      "url": "https://github.com/blinklabs-io/cardano-compose-stacks",
+      "language": "Go",
+      "stars": 8,
+      "forks": 0,
+      "lineMetricsComplete": true,
+      "additions": 12893,
+      "deletions": 682,
+      "commits": 53
+    },
+    {
+      "name": "cardano-dns",
+      "url": "https://github.com/blinklabs-io/cardano-dns",
+      "language": "Python",
+      "stars": 7,
+      "forks": 0,
+      "lineMetricsComplete": true,
+      "additions": 5,
+      "deletions": 2,
+      "commits": 3
+    },
+    {
+      "name": "cardano-mithril-stm",
+      "url": "https://github.com/blinklabs-io/cardano-mithril-stm",
+      "language": "Go",
+      "stars": 1,
+      "forks": 0,
+      "lineMetricsComplete": true,
+      "additions": 9001,
+      "deletions": 178,
+      "commits": 17
+    },
+    {
+      "name": "cardano-models",
+      "url": "https://github.com/blinklabs-io/cardano-models",
+      "language": "Go",
+      "stars": 4,
+      "forks": 2,
+      "lineMetricsComplete": true,
+      "additions": 1959,
+      "deletions": 204,
+      "commits": 35
+    },
+    {
+      "name": "cardano-plutus-vm-benchmark",
+      "url": "https://github.com/blinklabs-io/cardano-plutus-vm-benchmark",
+      "language": "HTML",
+      "stars": 1,
+      "forks": 0,
+      "lineMetricsComplete": true,
+      "additions": 1026439,
+      "deletions": 9492,
+      "commits": 51
+    },
+    {
+      "name": "cardano-txpump",
+      "url": "https://github.com/blinklabs-io/cardano-txpump",
+      "language": "Go",
+      "stars": 1,
+      "forks": 0,
+      "lineMetricsComplete": true,
+      "additions": 12007,
+      "deletions": 450,
+      "commits": 46
+    },
+    {
+      "name": "cardano-up",
+      "url": "https://github.com/blinklabs-io/cardano-up",
+      "language": "Go",
+      "stars": 25,
+      "forks": 5,
+      "lineMetricsComplete": true,
+      "additions": 4356,
+      "deletions": 764,
+      "commits": 46
+    },
+    {
+      "name": "cardano-up-packages",
+      "url": "https://github.com/blinklabs-io/cardano-up-packages",
+      "language": "Shell",
+      "stars": 0,
+      "forks": 1,
+      "lineMetricsComplete": true,
+      "additions": 6235,
+      "deletions": 419,
+      "commits": 98
+    },
+    {
+      "name": "cdnsd",
+      "url": "https://github.com/blinklabs-io/cdnsd",
+      "language": "Go",
+      "stars": 11,
+      "forks": 3,
+      "lineMetricsComplete": true,
+      "additions": 711,
+      "deletions": 345,
+      "commits": 33
+    },
+    {
+      "name": "demeter-ext-cardano-blockfrost",
+      "url": "https://github.com/blinklabs-io/demeter-ext-cardano-blockfrost",
+      "language": "Rust",
+      "stars": 0,
+      "forks": 0,
+      "lineMetricsComplete": true,
+      "additions": 12,
+      "deletions": 2,
+      "commits": 1
+    },
+    {
+      "name": "demeter-ext-cardano-kupo",
+      "url": "https://github.com/blinklabs-io/demeter-ext-cardano-kupo",
+      "language": "Rust",
+      "stars": 0,
+      "forks": 0,
+      "lineMetricsComplete": true,
+      "additions": 992,
+      "deletions": 128,
+      "commits": 7
+    },
+    {
+      "name": "demeter-ext-cardano-ogmios",
+      "url": "https://github.com/blinklabs-io/demeter-ext-cardano-ogmios",
+      "language": "Rust",
+      "stars": 0,
+      "forks": 0,
+      "lineMetricsComplete": true,
+      "additions": 4067,
+      "deletions": 39,
+      "commits": 2
+    },
+    {
+      "name": "demeter-ext-cardano-utxorpc",
+      "url": "https://github.com/blinklabs-io/demeter-ext-cardano-utxorpc",
+      "language": "Rust",
+      "stars": 0,
+      "forks": 0,
+      "lineMetricsComplete": true,
+      "additions": 0,
+      "deletions": 0,
+      "commits": 0
+    },
+    {
+      "name": "demo",
+      "url": "https://github.com/blinklabs-io/demo",
+      "language": "TypeScript",
+      "stars": 0,
+      "forks": 2,
+      "lineMetricsComplete": true,
+      "additions": 123678,
+      "deletions": 42349,
+      "commits": 113
+    },
+    {
+      "name": "dingo",
+      "url": "https://github.com/blinklabs-io/dingo",
+      "language": "Go",
+      "stars": 51,
+      "forks": 19,
+      "lineMetricsComplete": true,
+      "additions": 1576988,
+      "deletions": 507726,
+      "commits": 1796
+    },
+    {
+      "name": "dingo-operator",
+      "url": "https://github.com/blinklabs-io/dingo-operator",
+      "language": "Go",
+      "stars": 2,
+      "forks": 0,
+      "lineMetricsComplete": true,
+      "additions": 66241,
+      "deletions": 5118,
+      "commits": 138
+    },
+    {
+      "name": "dingo-plugins",
+      "url": "https://github.com/blinklabs-io/dingo-plugins",
+      "language": "Shell",
+      "stars": 0,
+      "forks": 0,
+      "lineMetricsComplete": true,
+      "additions": 1303,
+      "deletions": 3,
+      "commits": 3
+    },
+    {
+      "name": "dingoctl",
+      "url": "https://github.com/blinklabs-io/dingoctl",
+      "language": "Go",
+      "stars": 1,
+      "forks": 1,
+      "lineMetricsComplete": true,
+      "additions": 1759,
+      "deletions": 141,
+      "commits": 36
+    },
+    {
+      "name": "dmq-lib",
+      "url": "https://github.com/blinklabs-io/dmq-lib",
+      "language": "Go",
+      "stars": 1,
+      "forks": 1,
+      "lineMetricsComplete": true,
+      "additions": 1355,
+      "deletions": 346,
+      "commits": 30
+    },
+    {
+      "name": "dns-cli",
+      "url": "https://github.com/blinklabs-io/dns-cli",
+      "language": "Go",
+      "stars": 1,
+      "forks": 0,
+      "lineMetricsComplete": true,
+      "additions": 258,
+      "deletions": 275,
+      "commits": 12
+    },
+    {
+      "name": "dns-contracts",
+      "url": "https://github.com/blinklabs-io/dns-contracts",
+      "language": "Aiken",
+      "stars": 2,
+      "forks": 0,
+      "lineMetricsComplete": true,
+      "additions": 5,
+      "deletions": 2,
+      "commits": 3
+    },
+    {
+      "name": "dns-frontend",
+      "url": "https://github.com/blinklabs-io/dns-frontend",
+      "language": "TypeScript",
+      "stars": 1,
+      "forks": 0,
+      "lineMetricsComplete": true,
+      "additions": 2103,
+      "deletions": 1691,
+      "commits": 31
+    },
+    {
+      "name": "dns-protocol",
+      "url": "https://github.com/blinklabs-io/dns-protocol",
+      "language": "Go",
+      "stars": 0,
+      "forks": 0,
+      "lineMetricsComplete": true,
+      "additions": 4807,
+      "deletions": 12,
+      "commits": 6
+    },
+    {
+      "name": "docker-cardano-cli",
+      "url": "https://github.com/blinklabs-io/docker-cardano-cli",
+      "language": "Dockerfile",
+      "stars": 2,
+      "forks": 0,
+      "lineMetricsComplete": true,
+      "additions": 236,
+      "deletions": 29,
+      "commits": 15
+    },
+    {
+      "name": "docker-cardano-configs",
+      "url": "https://github.com/blinklabs-io/docker-cardano-configs",
+      "language": "Shell",
+      "stars": 2,
+      "forks": 1,
+      "lineMetricsComplete": true,
+      "additions": 7715,
+      "deletions": 3982,
+      "commits": 27
+    },
+    {
+      "name": "docker-cardano-db-sync",
+      "url": "https://github.com/blinklabs-io/docker-cardano-db-sync",
+      "language": "Dockerfile",
+      "stars": 3,
+      "forks": 5,
+      "lineMetricsComplete": true,
+      "additions": 47,
+      "deletions": 26,
+      "commits": 14
+    },
+    {
+      "name": "docker-cardano-node",
+      "url": "https://github.com/blinklabs-io/docker-cardano-node",
+      "language": "Shell",
+      "stars": 38,
+      "forks": 11,
+      "lineMetricsComplete": true,
+      "additions": 71,
+      "deletions": 45,
+      "commits": 22
+    },
+    {
+      "name": "docker-cardano-wallet",
+      "url": "https://github.com/blinklabs-io/docker-cardano-wallet",
+      "language": "Dockerfile",
+      "stars": 2,
+      "forks": 0,
+      "lineMetricsComplete": true,
+      "additions": 29,
+      "deletions": 26,
+      "commits": 15
+    },
+    {
+      "name": "docker-go",
+      "url": "https://github.com/blinklabs-io/docker-go",
+      "language": "Dockerfile",
+      "stars": 1,
+      "forks": 0,
+      "lineMetricsComplete": true,
+      "additions": 27,
+      "deletions": 24,
+      "commits": 13
+    },
+    {
+      "name": "docker-haskell",
+      "url": "https://github.com/blinklabs-io/docker-haskell",
+      "language": "Dockerfile",
+      "stars": 0,
+      "forks": 0,
+      "lineMetricsComplete": true,
+      "additions": 27,
+      "deletions": 23,
+      "commits": 11
+    },
+    {
+      "name": "docker-hydra-node",
+      "url": "https://github.com/blinklabs-io/docker-hydra-node",
+      "language": "Dockerfile",
+      "stars": 0,
+      "forks": 0,
+      "lineMetricsComplete": true,
+      "additions": 31,
+      "deletions": 28,
+      "commits": 17
+    },
+    {
+      "name": "docker-kupo",
+      "url": "https://github.com/blinklabs-io/docker-kupo",
+      "language": "Shell",
+      "stars": 0,
+      "forks": 0,
+      "lineMetricsComplete": true,
+      "additions": 30,
+      "deletions": 27,
+      "commits": 16
+    },
+    {
+      "name": "docker-minio",
+      "url": "https://github.com/blinklabs-io/docker-minio",
+      "language": "Dockerfile",
+      "stars": 0,
+      "forks": 1,
+      "lineMetricsComplete": true,
+      "additions": 36,
+      "deletions": 13,
+      "commits": 11
+    },
+    {
+      "name": "docker-mithril-client",
+      "url": "https://github.com/blinklabs-io/docker-mithril-client",
+      "language": "Dockerfile",
+      "stars": 1,
+      "forks": 0,
+      "lineMetricsComplete": true,
+      "additions": 51,
+      "deletions": 30,
+      "commits": 17
+    },
+    {
+      "name": "docker-mithril-signer",
+      "url": "https://github.com/blinklabs-io/docker-mithril-signer",
+      "language": "Dockerfile",
+      "stars": 1,
+      "forks": 0,
+      "lineMetricsComplete": true,
+      "additions": 48,
+      "deletions": 40,
+      "commits": 22
+    },
+    {
+      "name": "docker-ogmios",
+      "url": "https://github.com/blinklabs-io/docker-ogmios",
+      "language": "Dockerfile",
+      "stars": 0,
+      "forks": 0,
+      "lineMetricsComplete": true,
+      "additions": 33,
+      "deletions": 29,
+      "commits": 17
+    },
+    {
+      "name": "docker-openvpn",
+      "url": "https://github.com/blinklabs-io/docker-openvpn",
+      "language": "Shell",
+      "stars": 1,
+      "forks": 0,
+      "lineMetricsComplete": true,
+      "additions": 24,
+      "deletions": 24,
+      "commits": 10
+    },
+    {
+      "name": "docker-parity-subkey",
+      "url": "https://github.com/blinklabs-io/docker-parity-subkey",
+      "language": "Dockerfile",
+      "stars": 1,
+      "forks": 0,
+      "lineMetricsComplete": true,
+      "additions": 33,
+      "deletions": 22,
+      "commits": 11
+    },
+    {
+      "name": "docker-template",
+      "url": "https://github.com/blinklabs-io/docker-template",
+      "language": "Dockerfile",
+      "stars": 0,
+      "forks": 0,
+      "lineMetricsComplete": true,
+      "additions": 14,
+      "deletions": 2,
+      "commits": 3
+    },
+    {
+      "name": "docker-wireguard",
+      "url": "https://github.com/blinklabs-io/docker-wireguard",
+      "language": "Go",
+      "stars": 0,
+      "forks": 0,
+      "lineMetricsComplete": true,
+      "additions": 77,
+      "deletions": 57,
+      "commits": 20
+    },
+    {
+      "name": "docs",
+      "url": "https://github.com/blinklabs-io/docs",
+      "language": "TypeScript",
+      "stars": 1,
+      "forks": 2,
+      "lineMetricsComplete": true,
+      "additions": 84068,
+      "deletions": 10434,
+      "commits": 258
+    },
+    {
+      "name": "go-bip39",
+      "url": "https://github.com/blinklabs-io/go-bip39",
+      "language": "Go",
+      "stars": 1,
+      "forks": 1,
+      "lineMetricsComplete": true,
+      "additions": 440,
+      "deletions": 55,
+      "commits": 21
+    },
+    {
+      "name": "go-scls",
+      "url": "https://github.com/blinklabs-io/go-scls",
+      "language": "Go",
+      "stars": 2,
+      "forks": 0,
+      "lineMetricsComplete": true,
+      "additions": 6144,
+      "deletions": 456,
+      "commits": 23
+    },
+    {
+      "name": "gompact",
+      "url": "https://github.com/blinklabs-io/gompact",
+      "language": "Go",
+      "stars": 0,
+      "forks": 0,
+      "lineMetricsComplete": true,
+      "additions": 45338,
+      "deletions": 840,
+      "commits": 100
+    },
+    {
+      "name": "gouroboros",
+      "url": "https://github.com/blinklabs-io/gouroboros",
+      "language": "Go",
+      "stars": 81,
+      "forks": 40,
+      "lineMetricsComplete": true,
+      "additions": 233557,
+      "deletions": 39230,
+      "commits": 484
+    },
+    {
+      "name": "handshake-node",
+      "url": "https://github.com/blinklabs-io/handshake-node",
+      "language": "Go",
+      "stars": 5,
+      "forks": 0,
+      "lineMetricsComplete": true,
+      "additions": 249,
+      "deletions": 350,
+      "commits": 26
+    },
+    {
+      "name": "handshake-prometheus-exporter",
+      "url": "https://github.com/blinklabs-io/handshake-prometheus-exporter",
+      "language": "Python",
+      "stars": 1,
+      "forks": 0,
+      "lineMetricsComplete": true,
+      "additions": 22,
+      "deletions": 31,
+      "commits": 4
+    },
+    {
+      "name": "helm-charts",
+      "url": "https://github.com/blinklabs-io/helm-charts",
+      "language": "Python",
+      "stars": 4,
+      "forks": 3,
+      "lineMetricsComplete": true,
+      "additions": 15077,
+      "deletions": 2330,
+      "commits": 131
+    },
+    {
+      "name": "homebrew-cardano",
+      "url": "https://github.com/blinklabs-io/homebrew-cardano",
+      "language": "Ruby",
+      "stars": 0,
+      "forks": 0,
+      "lineMetricsComplete": true,
+      "additions": 227,
+      "deletions": 141,
+      "commits": 52
+    },
+    {
+      "name": "merkle-patricia-forestry",
+      "url": "https://github.com/blinklabs-io/merkle-patricia-forestry",
+      "language": "Go",
+      "stars": 3,
+      "forks": 6,
+      "lineMetricsComplete": true,
+      "additions": 638,
+      "deletions": 168,
+      "commits": 29
+    },
+    {
+      "name": "metadata",
+      "url": "https://github.com/blinklabs-io/metadata",
+      "language": null,
+      "stars": 0,
+      "forks": 0,
+      "lineMetricsComplete": true,
+      "additions": 5,
+      "deletions": 2,
+      "commits": 3
+    },
+    {
+      "name": "nview",
+      "url": "https://github.com/blinklabs-io/nview",
+      "language": "Go",
+      "stars": 40,
+      "forks": 5,
+      "lineMetricsComplete": true,
+      "additions": 14001,
+      "deletions": 1383,
+      "commits": 48
+    },
+    {
+      "name": "ouroboros-mock",
+      "url": "https://github.com/blinklabs-io/ouroboros-mock",
+      "language": "Go",
+      "stars": 2,
+      "forks": 4,
+      "lineMetricsComplete": true,
+      "additions": 74557,
+      "deletions": 2756,
+      "commits": 62
+    },
+    {
+      "name": "plutigo",
+      "url": "https://github.com/blinklabs-io/plutigo",
+      "language": "Go",
+      "stars": 38,
+      "forks": 6,
+      "lineMetricsComplete": true,
+      "additions": 59444,
+      "deletions": 14181,
+      "commits": 94
+    },
+    {
+      "name": "shai",
+      "url": "https://github.com/blinklabs-io/shai",
+      "language": "Go",
+      "stars": 2,
+      "forks": 1,
+      "lineMetricsComplete": true,
+      "additions": 10824,
+      "deletions": 491,
+      "commits": 49
+    },
+    {
+      "name": "shared-actions",
+      "url": "https://github.com/blinklabs-io/shared-actions",
+      "language": "Go",
+      "stars": 0,
+      "forks": 0,
+      "lineMetricsComplete": true,
+      "additions": 23410,
+      "deletions": 886,
+      "commits": 20
+    },
+    {
+      "name": "sign-test",
+      "url": "https://github.com/blinklabs-io/sign-test",
+      "language": "Makefile",
+      "stars": 0,
+      "forks": 0,
+      "lineMetricsComplete": true,
+      "additions": 49,
+      "deletions": 6,
+      "commits": 7
+    },
+    {
+      "name": "terraform-modules",
+      "url": "https://github.com/blinklabs-io/terraform-modules",
+      "language": "HCL",
+      "stars": 0,
+      "forks": 0,
+      "lineMetricsComplete": true,
+      "additions": 1879,
+      "deletions": 107,
+      "commits": 16
+    },
+    {
+      "name": "treasury-proposal",
+      "url": "https://github.com/blinklabs-io/treasury-proposal",
+      "language": "Shell",
+      "stars": 2,
+      "forks": 1,
+      "lineMetricsComplete": true,
+      "additions": 1099,
+      "deletions": 168,
+      "commits": 12
+    },
+    {
+      "name": "tx-submit-api",
+      "url": "https://github.com/blinklabs-io/tx-submit-api",
+      "language": "Go",
+      "stars": 16,
+      "forks": 2,
+      "lineMetricsComplete": true,
+      "additions": 393,
+      "deletions": 195,
+      "commits": 32
+    },
+    {
+      "name": "tx-submit-api-mirror",
+      "url": "https://github.com/blinklabs-io/tx-submit-api-mirror",
+      "language": "Go",
+      "stars": 4,
+      "forks": 0,
+      "lineMetricsComplete": true,
+      "additions": 2724,
+      "deletions": 507,
+      "commits": 40
+    },
+    {
+      "name": "txtop",
+      "url": "https://github.com/blinklabs-io/txtop",
+      "language": "Go",
+      "stars": 25,
+      "forks": 6,
+      "lineMetricsComplete": true,
+      "additions": 205,
+      "deletions": 167,
+      "commits": 30
+    },
+    {
+      "name": "vpn-contracts",
+      "url": "https://github.com/blinklabs-io/vpn-contracts",
+      "language": "Aiken",
+      "stars": 1,
+      "forks": 0,
+      "lineMetricsComplete": true,
+      "additions": 5,
+      "deletions": 2,
+      "commits": 3
+    },
+    {
+      "name": "vpn-frontend",
+      "url": "https://github.com/blinklabs-io/vpn-frontend",
+      "language": "TypeScript",
+      "stars": 1,
+      "forks": 1,
+      "lineMetricsComplete": true,
+      "additions": 701,
+      "deletions": 1129,
+      "commits": 14
+    },
+    {
+      "name": "vpn-indexer",
+      "url": "https://github.com/blinklabs-io/vpn-indexer",
+      "language": "Go",
+      "stars": 1,
+      "forks": 1,
+      "lineMetricsComplete": true,
+      "additions": 800,
+      "deletions": 680,
+      "commits": 52
+    },
+    {
+      "name": "vpn-infrastructure",
+      "url": "https://github.com/blinklabs-io/vpn-infrastructure",
+      "language": "Go Template",
+      "stars": 3,
+      "forks": 0,
+      "lineMetricsComplete": true,
+      "additions": 8,
+      "deletions": 5,
+      "commits": 6
+    }
+  ]
+}
