@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T14:08:32.883Z",
+  "generatedAt": "2026-12-22T14:24:56.218Z",
   "window": {
     "weeks": 12,
     "start": "2026-10-04",
@@ -8,12 +8,17 @@
   "inclusion": {
     "repositories": "Public, non-fork, non-archived, non-empty repositories; .github is excluded",
     "activity": "Default-branch weekly contributor statistics reported by GitHub",
-    "contributors": "Automation accounts are included in project totals and excluded from the human leaderboard"
+    "contributors": "Automation accounts are included in project totals and excluded from the human leaderboard",
+    "lineMetrics": "GitHub omits additions and deletions for repositories with 10,000 or more commits; organization line totals are unavailable if any included repository reaches that threshold"
+  },
+  "lineMetrics": {
+    "complete": true,
+    "unavailableForRepositories": []
   },
   "summary": {
     "publicProjects": 75,
     "activeProjects": 74,
-    "contributors": 24,
+    "contributors": 23,
     "commits": 5244,
     "additions": 3738144,
     "deletions": 696159,
@@ -163,6 +168,7 @@
       "language": "Go",
       "stars": 51,
       "forks": 19,
+      "lineMetricsComplete": true,
       "additions": 1576988,
       "deletions": 507726,
       "commits": 1796
@@ -173,6 +179,7 @@
       "language": "Go",
       "stars": 81,
       "forks": 40,
+      "lineMetricsComplete": true,
       "additions": 233557,
       "deletions": 39230,
       "commits": 484
@@ -183,6 +190,7 @@
       "language": "Go",
       "stars": 10,
       "forks": 8,
+      "lineMetricsComplete": true,
       "additions": 219996,
       "deletions": 31483,
       "commits": 354
@@ -193,6 +201,7 @@
       "language": "TypeScript",
       "stars": 1,
       "forks": 2,
+      "lineMetricsComplete": true,
       "additions": 84068,
       "deletions": 10434,
       "commits": 258
@@ -203,6 +212,7 @@
       "language": "Go",
       "stars": 2,
       "forks": 0,
+      "lineMetricsComplete": true,
       "additions": 66241,
       "deletions": 5118,
       "commits": 138
@@ -213,6 +223,7 @@
       "language": "Go",
       "stars": 43,
       "forks": 12,
+      "lineMetricsComplete": true,
       "additions": 48295,
       "deletions": 7336,
       "commits": 133
@@ -223,6 +234,7 @@
       "language": "Python",
       "stars": 4,
       "forks": 3,
+      "lineMetricsComplete": true,
       "additions": 15077,
       "deletions": 2330,
       "commits": 131
@@ -233,6 +245,7 @@
       "language": "Jinja",
       "stars": 5,
       "forks": 0,
+      "lineMetricsComplete": true,
       "additions": 485,
       "deletions": 432,
       "commits": 121
@@ -243,6 +256,7 @@
       "language": "TypeScript",
       "stars": 0,
       "forks": 2,
+      "lineMetricsComplete": true,
       "additions": 123678,
       "deletions": 42349,
       "commits": 113
@@ -253,6 +267,7 @@
       "language": "Go",
       "stars": 0,
       "forks": 0,
+      "lineMetricsComplete": true,
       "additions": 45338,
       "deletions": 840,
       "commits": 100
@@ -263,6 +278,7 @@
       "language": "Go",
       "stars": 0,
       "forks": 0,
+      "lineMetricsComplete": true,
       "additions": 21059,
       "deletions": 4120,
       "commits": 99
@@ -273,6 +289,7 @@
       "language": "Shell",
       "stars": 0,
       "forks": 1,
+      "lineMetricsComplete": true,
       "additions": 6235,
       "deletions": 419,
       "commits": 98
@@ -283,6 +300,7 @@
       "language": "Go",
       "stars": 38,
       "forks": 6,
+      "lineMetricsComplete": true,
       "additions": 59444,
       "deletions": 14181,
       "commits": 94
@@ -293,6 +311,7 @@
       "language": "Go",
       "stars": 2,
       "forks": 4,
+      "lineMetricsComplete": true,
       "additions": 74557,
       "deletions": 2756,
       "commits": 62
@@ -303,6 +322,7 @@
       "language": "Go",
       "stars": 8,
       "forks": 0,
+      "lineMetricsComplete": true,
       "additions": 12893,
       "deletions": 682,
       "commits": 53
@@ -313,6 +333,7 @@
       "language": "Go",
       "stars": 1,
       "forks": 1,
+      "lineMetricsComplete": true,
       "additions": 800,
       "deletions": 680,
       "commits": 52
@@ -323,6 +344,7 @@
       "language": "Ruby",
       "stars": 0,
       "forks": 0,
+      "lineMetricsComplete": true,
       "additions": 227,
       "deletions": 141,
       "commits": 52
@@ -333,6 +355,7 @@
       "language": "HTML",
       "stars": 1,
       "forks": 0,
+      "lineMetricsComplete": true,
       "additions": 1026439,
       "deletions": 9492,
       "commits": 51
@@ -343,6 +366,7 @@
       "language": "Go",
       "stars": 2,
       "forks": 1,
+      "lineMetricsComplete": true,
       "additions": 10824,
       "deletions": 491,
       "commits": 49
@@ -353,6 +377,7 @@
       "language": "Go",
       "stars": 40,
       "forks": 5,
+      "lineMetricsComplete": true,
       "additions": 14001,
       "deletions": 1383,
       "commits": 48
@@ -363,6 +388,7 @@
       "language": "Go",
       "stars": 1,
       "forks": 0,
+      "lineMetricsComplete": true,
       "additions": 12007,
       "deletions": 450,
       "commits": 46
@@ -373,6 +399,7 @@
       "language": "Go",
       "stars": 25,
       "forks": 5,
+      "lineMetricsComplete": true,
       "additions": 4356,
       "deletions": 764,
       "commits": 46
@@ -383,6 +410,7 @@
       "language": "Go",
       "stars": 4,
       "forks": 0,
+      "lineMetricsComplete": true,
       "additions": 2724,
       "deletions": 507,
       "commits": 40
@@ -393,6 +421,7 @@
       "language": "Go",
       "stars": 1,
       "forks": 1,
+      "lineMetricsComplete": true,
       "additions": 1759,
       "deletions": 141,
       "commits": 36
@@ -403,6 +432,7 @@
       "language": "Go",
       "stars": 4,
       "forks": 2,
+      "lineMetricsComplete": true,
       "additions": 1959,
       "deletions": 204,
       "commits": 35
@@ -413,6 +443,7 @@
       "language": "Go",
       "stars": 11,
       "forks": 3,
+      "lineMetricsComplete": true,
       "additions": 711,
       "deletions": 345,
       "commits": 33
@@ -423,6 +454,7 @@
       "language": "Go",
       "stars": 20,
       "forks": 7,
+      "lineMetricsComplete": true,
       "additions": 493,
       "deletions": 331,
       "commits": 32
@@ -433,6 +465,7 @@
       "language": "Go",
       "stars": 16,
       "forks": 2,
+      "lineMetricsComplete": true,
       "additions": 393,
       "deletions": 195,
       "commits": 32
@@ -443,6 +476,7 @@
       "language": "TypeScript",
       "stars": 1,
       "forks": 0,
+      "lineMetricsComplete": true,
       "additions": 2103,
       "deletions": 1691,
       "commits": 31
@@ -453,6 +487,7 @@
       "language": "Go",
       "stars": 1,
       "forks": 1,
+      "lineMetricsComplete": true,
       "additions": 1355,
       "deletions": 346,
       "commits": 30
@@ -463,6 +498,7 @@
       "language": "Go",
       "stars": 25,
       "forks": 6,
+      "lineMetricsComplete": true,
       "additions": 205,
       "deletions": 167,
       "commits": 30
@@ -473,6 +509,7 @@
       "language": "Go",
       "stars": 3,
       "forks": 6,
+      "lineMetricsComplete": true,
       "additions": 638,
       "deletions": 168,
       "commits": 29
@@ -483,6 +520,7 @@
       "language": "Shell",
       "stars": 2,
       "forks": 1,
+      "lineMetricsComplete": true,
       "additions": 7715,
       "deletions": 3982,
       "commits": 27
@@ -493,6 +531,7 @@
       "language": "Go",
       "stars": 5,
       "forks": 0,
+      "lineMetricsComplete": true,
       "additions": 249,
       "deletions": 350,
       "commits": 26
@@ -503,6 +542,7 @@
       "language": "Go",
       "stars": 1,
       "forks": 1,
+      "lineMetricsComplete": true,
       "additions": 5770,
       "deletions": 481,
       "commits": 25
@@ -513,6 +553,7 @@
       "language": "Go",
       "stars": 2,
       "forks": 0,
+      "lineMetricsComplete": true,
       "additions": 6144,
       "deletions": 456,
       "commits": 23
@@ -523,6 +564,7 @@
       "language": "Go",
       "stars": 2,
       "forks": 1,
+      "lineMetricsComplete": true,
       "additions": 393,
       "deletions": 430,
       "commits": 22
@@ -533,6 +575,7 @@
       "language": "Shell",
       "stars": 38,
       "forks": 11,
+      "lineMetricsComplete": true,
       "additions": 71,
       "deletions": 45,
       "commits": 22
@@ -543,6 +586,7 @@
       "language": "Dockerfile",
       "stars": 1,
       "forks": 0,
+      "lineMetricsComplete": true,
       "additions": 48,
       "deletions": 40,
       "commits": 22
@@ -553,6 +597,7 @@
       "language": "Go",
       "stars": 1,
       "forks": 1,
+      "lineMetricsComplete": true,
       "additions": 440,
       "deletions": 55,
       "commits": 21
@@ -563,6 +608,7 @@
       "language": "Go",
       "stars": 0,
       "forks": 0,
+      "lineMetricsComplete": true,
       "additions": 23410,
       "deletions": 886,
       "commits": 20
@@ -573,6 +619,7 @@
       "language": "Go",
       "stars": 0,
       "forks": 0,
+      "lineMetricsComplete": true,
       "additions": 77,
       "deletions": 57,
       "commits": 20
@@ -583,6 +630,7 @@
       "language": "Go",
       "stars": 1,
       "forks": 0,
+      "lineMetricsComplete": true,
       "additions": 9001,
       "deletions": 178,
       "commits": 17
@@ -593,6 +641,7 @@
       "language": "Dockerfile",
       "stars": 1,
       "forks": 0,
+      "lineMetricsComplete": true,
       "additions": 51,
       "deletions": 30,
       "commits": 17
@@ -603,6 +652,7 @@
       "language": "Dockerfile",
       "stars": 0,
       "forks": 0,
+      "lineMetricsComplete": true,
       "additions": 33,
       "deletions": 29,
       "commits": 17
@@ -613,6 +663,7 @@
       "language": "Dockerfile",
       "stars": 0,
       "forks": 0,
+      "lineMetricsComplete": true,
       "additions": 31,
       "deletions": 28,
       "commits": 17
@@ -623,6 +674,7 @@
       "language": "HCL",
       "stars": 0,
       "forks": 0,
+      "lineMetricsComplete": true,
       "additions": 1879,
       "deletions": 107,
       "commits": 16
@@ -633,6 +685,7 @@
       "language": "Shell",
       "stars": 0,
       "forks": 0,
+      "lineMetricsComplete": true,
       "additions": 30,
       "deletions": 27,
       "commits": 16
@@ -643,6 +696,7 @@
       "language": "Dockerfile",
       "stars": 2,
       "forks": 0,
+      "lineMetricsComplete": true,
       "additions": 236,
       "deletions": 29,
       "commits": 15
@@ -653,6 +707,7 @@
       "language": "Go",
       "stars": 1,
       "forks": 1,
+      "lineMetricsComplete": true,
       "additions": 68,
       "deletions": 43,
       "commits": 15
@@ -663,6 +718,7 @@
       "language": "Dockerfile",
       "stars": 2,
       "forks": 0,
+      "lineMetricsComplete": true,
       "additions": 29,
       "deletions": 26,
       "commits": 15
@@ -673,6 +729,7 @@
       "language": "TypeScript",
       "stars": 1,
       "forks": 1,
+      "lineMetricsComplete": true,
       "additions": 701,
       "deletions": 1129,
       "commits": 14
@@ -683,6 +740,7 @@
       "language": "Dockerfile",
       "stars": 3,
       "forks": 5,
+      "lineMetricsComplete": true,
       "additions": 47,
       "deletions": 26,
       "commits": 14
@@ -693,6 +751,7 @@
       "language": "Dockerfile",
       "stars": 1,
       "forks": 0,
+      "lineMetricsComplete": true,
       "additions": 27,
       "deletions": 24,
       "commits": 13
@@ -703,6 +762,7 @@
       "language": "Shell",
       "stars": 2,
       "forks": 1,
+      "lineMetricsComplete": true,
       "additions": 1099,
       "deletions": 168,
       "commits": 12
@@ -713,6 +773,7 @@
       "language": "Go",
       "stars": 1,
       "forks": 0,
+      "lineMetricsComplete": true,
       "additions": 258,
       "deletions": 275,
       "commits": 12
@@ -723,6 +784,7 @@
       "language": "Dockerfile",
       "stars": 0,
       "forks": 1,
+      "lineMetricsComplete": true,
       "additions": 36,
       "deletions": 13,
       "commits": 11
@@ -733,6 +795,7 @@
       "language": "Dockerfile",
       "stars": 1,
       "forks": 0,
+      "lineMetricsComplete": true,
       "additions": 33,
       "deletions": 22,
       "commits": 11
@@ -743,6 +806,7 @@
       "language": "Dockerfile",
       "stars": 0,
       "forks": 0,
+      "lineMetricsComplete": true,
       "additions": 27,
       "deletions": 23,
       "commits": 11
@@ -753,6 +817,7 @@
       "language": "Shell",
       "stars": 1,
       "forks": 0,
+      "lineMetricsComplete": true,
       "additions": 24,
       "deletions": 24,
       "commits": 10
@@ -763,6 +828,7 @@
       "language": "Rust",
       "stars": 0,
       "forks": 0,
+      "lineMetricsComplete": true,
       "additions": 992,
       "deletions": 128,
       "commits": 7
@@ -773,6 +839,7 @@
       "language": "Makefile",
       "stars": 0,
       "forks": 0,
+      "lineMetricsComplete": true,
       "additions": 49,
       "deletions": 6,
       "commits": 7
@@ -783,6 +850,7 @@
       "language": "Go",
       "stars": 0,
       "forks": 0,
+      "lineMetricsComplete": true,
       "additions": 4807,
       "deletions": 12,
       "commits": 6
@@ -793,6 +861,7 @@
       "language": "C++",
       "stars": 1,
       "forks": 0,
+      "lineMetricsComplete": true,
       "additions": 18,
       "deletions": 8,
       "commits": 6
@@ -803,6 +872,7 @@
       "language": "Go Template",
       "stars": 3,
       "forks": 0,
+      "lineMetricsComplete": true,
       "additions": 8,
       "deletions": 5,
       "commits": 6
@@ -813,6 +883,7 @@
       "language": "Python",
       "stars": 1,
       "forks": 0,
+      "lineMetricsComplete": true,
       "additions": 22,
       "deletions": 31,
       "commits": 4
@@ -823,6 +894,7 @@
       "language": "Shell",
       "stars": 0,
       "forks": 0,
+      "lineMetricsComplete": true,
       "additions": 1303,
       "deletions": 3,
       "commits": 3
@@ -833,6 +905,7 @@
       "language": "Dockerfile",
       "stars": 0,
       "forks": 0,
+      "lineMetricsComplete": true,
       "additions": 14,
       "deletions": 2,
       "commits": 3
@@ -843,6 +916,7 @@
       "language": "Python",
       "stars": 7,
       "forks": 0,
+      "lineMetricsComplete": true,
       "additions": 5,
       "deletions": 2,
       "commits": 3
@@ -853,6 +927,7 @@
       "language": "Aiken",
       "stars": 2,
       "forks": 0,
+      "lineMetricsComplete": true,
       "additions": 5,
       "deletions": 2,
       "commits": 3
@@ -863,6 +938,7 @@
       "language": null,
       "stars": 0,
       "forks": 0,
+      "lineMetricsComplete": true,
       "additions": 5,
       "deletions": 2,
       "commits": 3
@@ -873,6 +949,7 @@
       "language": "Aiken",
       "stars": 1,
       "forks": 0,
+      "lineMetricsComplete": true,
       "additions": 5,
       "deletions": 2,
       "commits": 3
@@ -883,6 +960,7 @@
       "language": "Rust",
       "stars": 0,
       "forks": 0,
+      "lineMetricsComplete": true,
       "additions": 4067,
       "deletions": 39,
       "commits": 2
@@ -893,6 +971,7 @@
       "language": "Rust",
       "stars": 0,
       "forks": 0,
+      "lineMetricsComplete": true,
       "additions": 12,
       "deletions": 2,
       "commits": 1
@@ -998,13 +1077,6 @@
       "deletions": 6257
     },
     {
-      "login": "Unknown",
-      "url": null,
-      "commits": 3,
-      "additions": 235,
-      "deletions": 44
-    },
-    {
       "login": "JaeBrian",
       "url": "https://github.com/JaeBrian",
       "commits": 2,
@@ -1075,6 +1147,7 @@
       "language": "Go",
       "stars": 0,
       "forks": 0,
+      "lineMetricsComplete": true,
       "additions": 21059,
       "deletions": 4120,
       "commits": 99
@@ -1085,6 +1158,7 @@
       "language": "Go",
       "stars": 43,
       "forks": 12,
+      "lineMetricsComplete": true,
       "additions": 48295,
       "deletions": 7336,
       "commits": 133
@@ -1095,6 +1169,7 @@
       "language": "C++",
       "stars": 1,
       "forks": 0,
+      "lineMetricsComplete": true,
       "additions": 18,
       "deletions": 8,
       "commits": 6
@@ -1105,6 +1180,7 @@
       "language": "Jinja",
       "stars": 5,
       "forks": 0,
+      "lineMetricsComplete": true,
       "additions": 485,
       "deletions": 432,
       "commits": 121
@@ -1115,6 +1191,7 @@
       "language": "Go",
       "stars": 1,
       "forks": 1,
+      "lineMetricsComplete": true,
       "additions": 5770,
       "deletions": 481,
       "commits": 25
@@ -1125,6 +1202,7 @@
       "language": "Go",
       "stars": 20,
       "forks": 7,
+      "lineMetricsComplete": true,
       "additions": 493,
       "deletions": 331,
       "commits": 32
@@ -1135,6 +1213,7 @@
       "language": "Go",
       "stars": 2,
       "forks": 1,
+      "lineMetricsComplete": true,
       "additions": 393,
       "deletions": 430,
       "commits": 22
@@ -1145,6 +1224,7 @@
       "language": "Go",
       "stars": 1,
       "forks": 1,
+      "lineMetricsComplete": true,
       "additions": 68,
       "deletions": 43,
       "commits": 15
@@ -1155,6 +1235,7 @@
       "language": "Go",
       "stars": 10,
       "forks": 8,
+      "lineMetricsComplete": true,
       "additions": 219996,
       "deletions": 31483,
       "commits": 354
@@ -1165,6 +1246,7 @@
       "language": "Go",
       "stars": 8,
       "forks": 0,
+      "lineMetricsComplete": true,
       "additions": 12893,
       "deletions": 682,
       "commits": 53
@@ -1175,6 +1257,7 @@
       "language": "Python",
       "stars": 7,
       "forks": 0,
+      "lineMetricsComplete": true,
       "additions": 5,
       "deletions": 2,
       "commits": 3
@@ -1185,6 +1268,7 @@
       "language": "Go",
       "stars": 1,
       "forks": 0,
+      "lineMetricsComplete": true,
       "additions": 9001,
       "deletions": 178,
       "commits": 17
@@ -1195,6 +1279,7 @@
       "language": "Go",
       "stars": 4,
       "forks": 2,
+      "lineMetricsComplete": true,
       "additions": 1959,
       "deletions": 204,
       "commits": 35
@@ -1205,6 +1290,7 @@
       "language": "HTML",
       "stars": 1,
       "forks": 0,
+      "lineMetricsComplete": true,
       "additions": 1026439,
       "deletions": 9492,
       "commits": 51
@@ -1215,6 +1301,7 @@
       "language": "Go",
       "stars": 1,
       "forks": 0,
+      "lineMetricsComplete": true,
       "additions": 12007,
       "deletions": 450,
       "commits": 46
@@ -1225,6 +1312,7 @@
       "language": "Go",
       "stars": 25,
       "forks": 5,
+      "lineMetricsComplete": true,
       "additions": 4356,
       "deletions": 764,
       "commits": 46
@@ -1235,6 +1323,7 @@
       "language": "Shell",
       "stars": 0,
       "forks": 1,
+      "lineMetricsComplete": true,
       "additions": 6235,
       "deletions": 419,
       "commits": 98
@@ -1245,6 +1334,7 @@
       "language": "Go",
       "stars": 11,
       "forks": 3,
+      "lineMetricsComplete": true,
       "additions": 711,
       "deletions": 345,
       "commits": 33
@@ -1255,6 +1345,7 @@
       "language": "Rust",
       "stars": 0,
       "forks": 0,
+      "lineMetricsComplete": true,
       "additions": 12,
       "deletions": 2,
       "commits": 1
@@ -1265,6 +1356,7 @@
       "language": "Rust",
       "stars": 0,
       "forks": 0,
+      "lineMetricsComplete": true,
       "additions": 992,
       "deletions": 128,
       "commits": 7
@@ -1275,6 +1367,7 @@
       "language": "Rust",
       "stars": 0,
       "forks": 0,
+      "lineMetricsComplete": true,
       "additions": 4067,
       "deletions": 39,
       "commits": 2
@@ -1285,6 +1378,7 @@
       "language": "Rust",
       "stars": 0,
       "forks": 0,
+      "lineMetricsComplete": true,
       "additions": 0,
       "deletions": 0,
       "commits": 0
@@ -1295,6 +1389,7 @@
       "language": "TypeScript",
       "stars": 0,
       "forks": 2,
+      "lineMetricsComplete": true,
       "additions": 123678,
       "deletions": 42349,
       "commits": 113
@@ -1305,6 +1400,7 @@
       "language": "Go",
       "stars": 51,
       "forks": 19,
+      "lineMetricsComplete": true,
       "additions": 1576988,
       "deletions": 507726,
       "commits": 1796
@@ -1315,6 +1411,7 @@
       "language": "Go",
       "stars": 2,
       "forks": 0,
+      "lineMetricsComplete": true,
       "additions": 66241,
       "deletions": 5118,
       "commits": 138
@@ -1325,6 +1422,7 @@
       "language": "Shell",
       "stars": 0,
       "forks": 0,
+      "lineMetricsComplete": true,
       "additions": 1303,
       "deletions": 3,
       "commits": 3
@@ -1335,6 +1433,7 @@
       "language": "Go",
       "stars": 1,
       "forks": 1,
+      "lineMetricsComplete": true,
       "additions": 1759,
       "deletions": 141,
       "commits": 36
@@ -1345,6 +1444,7 @@
       "language": "Go",
       "stars": 1,
       "forks": 1,
+      "lineMetricsComplete": true,
       "additions": 1355,
       "deletions": 346,
       "commits": 30
@@ -1355,6 +1455,7 @@
       "language": "Go",
       "stars": 1,
       "forks": 0,
+      "lineMetricsComplete": true,
       "additions": 258,
       "deletions": 275,
       "commits": 12
@@ -1365,6 +1466,7 @@
       "language": "Aiken",
       "stars": 2,
       "forks": 0,
+      "lineMetricsComplete": true,
       "additions": 5,
       "deletions": 2,
       "commits": 3
@@ -1375,6 +1477,7 @@
       "language": "TypeScript",
       "stars": 1,
       "forks": 0,
+      "lineMetricsComplete": true,
       "additions": 2103,
       "deletions": 1691,
       "commits": 31
@@ -1385,6 +1488,7 @@
       "language": "Go",
       "stars": 0,
       "forks": 0,
+      "lineMetricsComplete": true,
       "additions": 4807,
       "deletions": 12,
       "commits": 6
@@ -1395,6 +1499,7 @@
       "language": "Dockerfile",
       "stars": 2,
       "forks": 0,
+      "lineMetricsComplete": true,
       "additions": 236,
       "deletions": 29,
       "commits": 15
@@ -1405,6 +1510,7 @@
       "language": "Shell",
       "stars": 2,
       "forks": 1,
+      "lineMetricsComplete": true,
       "additions": 7715,
       "deletions": 3982,
       "commits": 27
@@ -1415,6 +1521,7 @@
       "language": "Dockerfile",
       "stars": 3,
       "forks": 5,
+      "lineMetricsComplete": true,
       "additions": 47,
       "deletions": 26,
       "commits": 14
@@ -1425,6 +1532,7 @@
       "language": "Shell",
       "stars": 38,
       "forks": 11,
+      "lineMetricsComplete": true,
       "additions": 71,
       "deletions": 45,
       "commits": 22
@@ -1435,6 +1543,7 @@
       "language": "Dockerfile",
       "stars": 2,
       "forks": 0,
+      "lineMetricsComplete": true,
       "additions": 29,
       "deletions": 26,
       "commits": 15
@@ -1445,6 +1554,7 @@
       "language": "Dockerfile",
       "stars": 1,
       "forks": 0,
+      "lineMetricsComplete": true,
       "additions": 27,
       "deletions": 24,
       "commits": 13
@@ -1455,6 +1565,7 @@
       "language": "Dockerfile",
       "stars": 0,
       "forks": 0,
+      "lineMetricsComplete": true,
       "additions": 27,
       "deletions": 23,
       "commits": 11
@@ -1465,6 +1576,7 @@
       "language": "Dockerfile",
       "stars": 0,
       "forks": 0,
+      "lineMetricsComplete": true,
       "additions": 31,
       "deletions": 28,
       "commits": 17
@@ -1475,6 +1587,7 @@
       "language": "Shell",
       "stars": 0,
       "forks": 0,
+      "lineMetricsComplete": true,
       "additions": 30,
       "deletions": 27,
       "commits": 16
@@ -1485,6 +1598,7 @@
       "language": "Dockerfile",
       "stars": 0,
       "forks": 1,
+      "lineMetricsComplete": true,
       "additions": 36,
       "deletions": 13,
       "commits": 11
@@ -1495,6 +1609,7 @@
       "language": "Dockerfile",
       "stars": 1,
       "forks": 0,
+      "lineMetricsComplete": true,
       "additions": 51,
       "deletions": 30,
       "commits": 17
@@ -1505,6 +1620,7 @@
       "language": "Dockerfile",
       "stars": 1,
       "forks": 0,
+      "lineMetricsComplete": true,
       "additions": 48,
       "deletions": 40,
       "commits": 22
@@ -1515,6 +1631,7 @@
       "language": "Dockerfile",
       "stars": 0,
       "forks": 0,
+      "lineMetricsComplete": true,
       "additions": 33,
       "deletions": 29,
       "commits": 17
@@ -1525,6 +1642,7 @@
       "language": "Shell",
       "stars": 1,
       "forks": 0,
+      "lineMetricsComplete": true,
       "additions": 24,
       "deletions": 24,
       "commits": 10
@@ -1535,6 +1653,7 @@
       "language": "Dockerfile",
       "stars": 1,
       "forks": 0,
+      "lineMetricsComplete": true,
       "additions": 33,
       "deletions": 22,
       "commits": 11
@@ -1545,6 +1664,7 @@
       "language": "Dockerfile",
       "stars": 0,
       "forks": 0,
+      "lineMetricsComplete": true,
       "additions": 14,
       "deletions": 2,
       "commits": 3
@@ -1555,6 +1675,7 @@
       "language": "Go",
       "stars": 0,
       "forks": 0,
+      "lineMetricsComplete": true,
       "additions": 77,
       "deletions": 57,
       "commits": 20
@@ -1565,6 +1686,7 @@
       "language": "TypeScript",
       "stars": 1,
       "forks": 2,
+      "lineMetricsComplete": true,
       "additions": 84068,
       "deletions": 10434,
       "commits": 258
@@ -1575,6 +1697,7 @@
       "language": "Go",
       "stars": 1,
       "forks": 1,
+      "lineMetricsComplete": true,
       "additions": 440,
       "deletions": 55,
       "commits": 21
@@ -1585,6 +1708,7 @@
       "language": "Go",
       "stars": 2,
       "forks": 0,
+      "lineMetricsComplete": true,
       "additions": 6144,
       "deletions": 456,
       "commits": 23
@@ -1595,6 +1719,7 @@
       "language": "Go",
       "stars": 0,
       "forks": 0,
+      "lineMetricsComplete": true,
       "additions": 45338,
       "deletions": 840,
       "commits": 100
@@ -1605,6 +1730,7 @@
       "language": "Go",
       "stars": 81,
       "forks": 40,
+      "lineMetricsComplete": true,
       "additions": 233557,
       "deletions": 39230,
       "commits": 484
@@ -1615,6 +1741,7 @@
       "language": "Go",
       "stars": 5,
       "forks": 0,
+      "lineMetricsComplete": true,
       "additions": 249,
       "deletions": 350,
       "commits": 26
@@ -1625,6 +1752,7 @@
       "language": "Python",
       "stars": 1,
       "forks": 0,
+      "lineMetricsComplete": true,
       "additions": 22,
       "deletions": 31,
       "commits": 4
@@ -1635,6 +1763,7 @@
       "language": "Python",
       "stars": 4,
       "forks": 3,
+      "lineMetricsComplete": true,
       "additions": 15077,
       "deletions": 2330,
       "commits": 131
@@ -1645,6 +1774,7 @@
       "language": "Ruby",
       "stars": 0,
       "forks": 0,
+      "lineMetricsComplete": true,
       "additions": 227,
       "deletions": 141,
       "commits": 52
@@ -1655,6 +1785,7 @@
       "language": "Go",
       "stars": 3,
       "forks": 6,
+      "lineMetricsComplete": true,
       "additions": 638,
       "deletions": 168,
       "commits": 29
@@ -1665,6 +1796,7 @@
       "language": null,
       "stars": 0,
       "forks": 0,
+      "lineMetricsComplete": true,
       "additions": 5,
       "deletions": 2,
       "commits": 3
@@ -1675,6 +1807,7 @@
       "language": "Go",
       "stars": 40,
       "forks": 5,
+      "lineMetricsComplete": true,
       "additions": 14001,
       "deletions": 1383,
       "commits": 48
@@ -1685,6 +1818,7 @@
       "language": "Go",
       "stars": 2,
       "forks": 4,
+      "lineMetricsComplete": true,
       "additions": 74557,
       "deletions": 2756,
       "commits": 62
@@ -1695,6 +1829,7 @@
       "language": "Go",
       "stars": 38,
       "forks": 6,
+      "lineMetricsComplete": true,
       "additions": 59444,
       "deletions": 14181,
       "commits": 94
@@ -1705,6 +1840,7 @@
       "language": "Go",
       "stars": 2,
       "forks": 1,
+      "lineMetricsComplete": true,
       "additions": 10824,
       "deletions": 491,
       "commits": 49
@@ -1715,6 +1851,7 @@
       "language": "Go",
       "stars": 0,
       "forks": 0,
+      "lineMetricsComplete": true,
       "additions": 23410,
       "deletions": 886,
       "commits": 20
@@ -1725,6 +1862,7 @@
       "language": "Makefile",
       "stars": 0,
       "forks": 0,
+      "lineMetricsComplete": true,
       "additions": 49,
       "deletions": 6,
       "commits": 7
@@ -1735,6 +1873,7 @@
       "language": "HCL",
       "stars": 0,
       "forks": 0,
+      "lineMetricsComplete": true,
       "additions": 1879,
       "deletions": 107,
       "commits": 16
@@ -1745,6 +1884,7 @@
       "language": "Shell",
       "stars": 2,
       "forks": 1,
+      "lineMetricsComplete": true,
       "additions": 1099,
       "deletions": 168,
       "commits": 12
@@ -1755,6 +1895,7 @@
       "language": "Go",
       "stars": 16,
       "forks": 2,
+      "lineMetricsComplete": true,
       "additions": 393,
       "deletions": 195,
       "commits": 32
@@ -1765,6 +1906,7 @@
       "language": "Go",
       "stars": 4,
       "forks": 0,
+      "lineMetricsComplete": true,
       "additions": 2724,
       "deletions": 507,
       "commits": 40
@@ -1775,6 +1917,7 @@
       "language": "Go",
       "stars": 25,
       "forks": 6,
+      "lineMetricsComplete": true,
       "additions": 205,
       "deletions": 167,
       "commits": 30
@@ -1785,6 +1928,7 @@
       "language": "Aiken",
       "stars": 1,
       "forks": 0,
+      "lineMetricsComplete": true,
       "additions": 5,
       "deletions": 2,
       "commits": 3
@@ -1795,6 +1939,7 @@
       "language": "TypeScript",
       "stars": 1,
       "forks": 1,
+      "lineMetricsComplete": true,
       "additions": 701,
       "deletions": 1129,
       "commits": 14
@@ -1805,6 +1950,7 @@
       "language": "Go",
       "stars": 1,
       "forks": 1,
+      "lineMetricsComplete": true,
       "additions": 800,
       "deletions": 680,
       "commits": 52
@@ -1815,6 +1961,7 @@
       "language": "Go Template",
       "stars": 3,
       "forks": 0,
+      "lineMetricsComplete": true,
       "additions": 8,
       "deletions": 5,
       "commits": 6

@@ -10,6 +10,7 @@ const START_MARKER = "<!-- PROFILE_STATS:START -->";
 const END_MARKER = "<!-- PROFILE_STATS:END -->";
 const WEEK_SECONDS = 7 * 24 * 60 * 60;
 const WINDOW_WEEKS = 12;
+const LARGE_REPOSITORY_COMMIT_THRESHOLD = 10_000;
 // GitHub reports these service accounts as ordinary User records rather than
 // Bot records, so keep them out of the human contributor leaderboard explicitly.
 const AUTOMATION_LOGINS = new Set(["chadaibbhot-git", "claude"]);
@@ -119,22 +120,30 @@ export function aggregateActivity(repositories, contributorStats, now = new Date
   for (let repoIndex = 0; repoIndex < repositories.length; repoIndex += 1) {
     const repository = repositories[repoIndex];
     const contributors = contributorStats[repoIndex] || [];
+    // GitHub omits addition and deletion counts for repositories with at least
+    // 10,000 commits. Preserve commit activity, but do not publish partial line
+    // totals as though they covered the whole organization.
+    const lifetimeCommits = contributors.reduce(
+      (sum, contributor) => sum + (Number(contributor.total) || 0),
+      0,
+    );
     const project = {
       name: repository.name,
       url: repository.html_url,
       language: repository.language,
       stars: repository.stargazers_count,
       forks: repository.forks_count,
+      lineMetricsComplete: lifetimeCommits < LARGE_REPOSITORY_COMMIT_THRESHOLD,
       additions: 0,
       deletions: 0,
       commits: 0,
     };
 
     for (const contributor of contributors) {
-      const login = contributor.author?.login || "Unknown";
-      let person = people.get(login);
-      if (!person) {
-        person = { login, url: contributor.author?.html_url || null, commits: 0, additions: 0, deletions: 0 };
+      const login = contributor.author?.login;
+      let person = login ? people.get(login) : null;
+      if (login && !person) {
+        person = { login, url: contributor.author.html_url || null, commits: 0, additions: 0, deletions: 0 };
         people.set(login, person);
       }
 
@@ -149,9 +158,11 @@ export function aggregateActivity(repositories, contributorStats, now = new Date
         project.additions += week.a;
         project.deletions += Math.abs(week.d);
         project.commits += week.c;
-        person.additions += week.a;
-        person.deletions += Math.abs(week.d);
-        person.commits += week.c;
+        if (person) {
+          person.additions += week.a;
+          person.deletions += Math.abs(week.d);
+          person.commits += week.c;
+        }
       }
     }
     projectTotals.push(project);
@@ -175,6 +186,10 @@ export function aggregateActivity(repositories, contributorStats, now = new Date
     deletions: sum.deletions + week.deletions,
     commits: sum.commits + week.commits,
   }), { additions: 0, deletions: 0, commits: 0 });
+  const repositoriesWithoutLineMetrics = projectTotals
+    .filter((repository) => !repository.lineMetricsComplete)
+    .map((repository) => repository.name);
+  const lineMetricsComplete = repositoriesWithoutLineMetrics.length === 0;
 
   return {
     generatedAt: now.toISOString(),
@@ -187,15 +202,20 @@ export function aggregateActivity(repositories, contributorStats, now = new Date
       repositories: "Public, non-fork, non-archived, non-empty repositories; .github is excluded",
       activity: "Default-branch weekly contributor statistics reported by GitHub",
       contributors: "Automation accounts are included in project totals and excluded from the human leaderboard",
+      lineMetrics: "GitHub omits additions and deletions for repositories with 10,000 or more commits; organization line totals are unavailable if any included repository reaches that threshold",
+    },
+    lineMetrics: {
+      complete: lineMetricsComplete,
+      unavailableForRepositories: repositoriesWithoutLineMetrics,
     },
     summary: {
       publicProjects: repositories.length,
       activeProjects: topRepositories.length,
       contributors: topContributors.length,
       commits: total.commits,
-      additions: total.additions,
-      deletions: total.deletions,
-      linesChanged: total.additions + total.deletions,
+      additions: lineMetricsComplete ? total.additions : null,
+      deletions: lineMetricsComplete ? total.deletions : null,
+      linesChanged: lineMetricsComplete ? total.additions + total.deletions : null,
       stars: repositories.reduce((sum, repository) => sum + repository.stargazers_count, 0),
     },
     weeks,
@@ -265,12 +285,13 @@ function svgFrame({ width, height, title, description, body }) {
 }
 
 export function renderOverview(data) {
+  const lineMetricsComplete = data.lineMetrics?.complete !== false;
   const cards = [
     ["Public projects", data.summary.publicProjects],
     ["Active projects", data.summary.activeProjects],
     ["Commits", data.summary.commits],
     ["Contributors", data.summary.contributors],
-    ["Lines changed", data.summary.linesChanged],
+    lineMetricsComplete ? ["Lines changed", data.summary.linesChanged] : ["Stars", data.summary.stars],
   ];
   const cardBody = cards.map(([label, value], index) => {
     const x = 26 + index * 184;
@@ -294,6 +315,7 @@ export function renderOverview(data) {
 }
 
 export function renderActivity(data) {
+  const lineMetricsComplete = data.lineMetrics?.complete !== false;
   const chartLeft = 62;
   const chartWidth = 872;
   const baseline = 206;
@@ -306,8 +328,8 @@ export function renderActivity(data) {
     const width = slot * 0.28;
     const additionsHeight = Math.log1p(week.additions) / Math.log1p(maxLines) * maxHeight;
     const deletionsHeight = Math.log1p(week.deletions) / Math.log1p(maxLines) * maxHeight;
-    return `<rect class="blue" x="${x.toFixed(1)}" y="${(baseline - additionsHeight).toFixed(1)}" width="${width.toFixed(1)}" height="${additionsHeight.toFixed(1)}" rx="2"/>
-      <rect class="coral" x="${(x + width + 3).toFixed(1)}" y="${baseline}" width="${width.toFixed(1)}" height="${deletionsHeight.toFixed(1)}" rx="2"/>
+    return `${lineMetricsComplete ? `<rect class="blue" x="${x.toFixed(1)}" y="${(baseline - additionsHeight).toFixed(1)}" width="${width.toFixed(1)}" height="${additionsHeight.toFixed(1)}" rx="2"/>
+      <rect class="coral" x="${(x + width + 3).toFixed(1)}" y="${baseline}" width="${width.toFixed(1)}" height="${deletionsHeight.toFixed(1)}" rx="2"/>` : ""}
       <text class="muted" x="${(chartLeft + index * slot + slot / 2).toFixed(1)}" y="350" font-size="10" text-anchor="middle">${escapeXml(week.start.slice(5))}</text>`;
   }).join("\n");
   const commitPoints = data.weeks.map((week, index) => [
@@ -324,9 +346,9 @@ export function renderActivity(data) {
     description: "Weekly additions, deletions and commits on public project default branches",
     body: `<text class="text" x="26" y="36" font-size="20" font-weight="700">Code shipped each week</text>
       <circle class="blue-soft" cx="646" cy="31" r="5"/><text class="muted" x="657" y="35" font-size="12">Commits</text>
-      <rect class="blue" x="728" y="25" width="10" height="10" rx="2"/><text class="muted" x="744" y="35" font-size="12">Lines added</text>
+      ${lineMetricsComplete ? `<rect class="blue" x="728" y="25" width="10" height="10" rx="2"/><text class="muted" x="744" y="35" font-size="12">Lines added</text>
       <rect class="coral" x="822" y="25" width="10" height="10" rx="2"/><text class="muted" x="838" y="35" font-size="12">Lines removed</text>
-      <text class="muted" x="934" y="56" font-size="10" text-anchor="end">Line bars use a log scale</text>
+      <text class="muted" x="934" y="56" font-size="10" text-anchor="end">Line bars use a log scale</text>` : `<text class="muted" x="934" y="35" font-size="11" text-anchor="end">Line totals unavailable for repositories with 10,000+ commits</text>`}
       <line class="grid" x1="${chartLeft}" y1="${baseline}" x2="934" y2="${baseline}"/>
       <line class="grid" x1="${chartLeft}" y1="70" x2="934" y2="70" stroke-dasharray="3 5"/>
       <line class="grid" x1="${chartLeft}" y1="328" x2="934" y2="328" stroke-dasharray="3 5"/>
@@ -342,7 +364,10 @@ function leaderboardRows(items, { x, y, width, value, label, colorClass }) {
   return topItems.map((item, index) => {
     const rowY = y + index * 34;
     const barWidth = Math.max(3, value(item) / maxValue * (width - 185));
-    return `<text class="text" x="${x}" y="${rowY}" font-size="12" font-weight="600">${escapeXml(label(item).slice(0, 25))}</text>
+    const fullLabel = label(item);
+    const visibleLabel = fullLabel.length > 16 ? `${fullLabel.slice(0, 15)}…` : fullLabel;
+    const title = visibleLabel === fullLabel ? "" : `<title>${escapeXml(fullLabel)}</title>`;
+    return `<text class="text" x="${x}" y="${rowY}" font-size="12" font-weight="600">${escapeXml(visibleLabel)}${title}</text>
       <rect class="surface" x="${x + 130}" y="${rowY - 12}" width="${width - 180}" height="13" rx="6"/>
       <rect class="${colorClass}" x="${x + 130}" y="${rowY - 12}" width="${barWidth.toFixed(1)}" height="13" rx="6"/>
       <text class="muted" x="${x + width}" y="${rowY}" font-size="11" text-anchor="end">${escapeXml(fullNumber(value(item)))}</text>`;
@@ -375,13 +400,16 @@ export function replaceStatsBlock(readme, content) {
 
 function renderReadmeBlock(data) {
   const updated = new Intl.DateTimeFormat("en", { dateStyle: "long", timeZone: "UTC" }).format(new Date(data.generatedAt));
+  const totals = data.lineMetrics?.complete === false
+    ? "Line totals unavailable for repositories with 10,000+ commits"
+    : `${fullNumber(data.summary.additions)} lines added · ${fullNumber(data.summary.deletions)} lines removed`;
   return `<p align="center"><img src="./assets/overview.svg" width="100%" alt="Blink Labs open source overview"></p>
 
 <p align="center"><img src="./assets/activity.svg" width="100%" alt="Twelve weeks of Blink Labs code activity"></p>
 
 <p align="center"><img src="./assets/leaderboard.svg" width="100%" alt="Most active Blink Labs projects and contributors"></p>
 
-<p align="center"><sub>Updated ${updated} UTC · Rolling ${data.window.weeks}-week window · ${fullNumber(data.summary.additions)} lines added · ${fullNumber(data.summary.deletions)} lines removed</sub></p>`;
+<p align="center"><sub>Updated ${updated} UTC · Rolling ${data.window.weeks}-week window · ${totals}</sub></p>`;
 }
 
 export async function writeProfile(data) {
@@ -411,7 +439,7 @@ async function main() {
   console.log(`Updated profile for ${org}: ${data.summary.commits} commits across ${data.summary.activeProjects} active projects`);
 }
 
-if (import.meta.url === pathToFileURL(process.argv[1]).href) {
+if (process.argv[1] && import.meta.url === pathToFileURL(process.argv[1]).href) {
   main().catch((error) => {
     console.error(error);
     process.exitCode = 1;

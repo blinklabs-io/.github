@@ -12,7 +12,8 @@ activity dashboard.
   the `PROFILE_STATS` markers normally. The workflow owns everything between
   those markers.
 - `scripts/update-profile.mjs` reads GitHub's weekly contributor statistics for
-  public, non-fork, non-archived repositories and generates the dashboard.
+  public, non-fork, non-archived, non-empty repositories and generates the
+  dashboard.
 - `profile/assets/` contains the generated light/dark-aware SVG graphics.
 - `profile/data/activity.json` records the generated totals and the inclusion
   rules behind them.

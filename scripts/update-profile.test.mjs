@@ -31,17 +31,36 @@ test("aggregates weekly repository and human contributor activity", () => {
     { author: { login: "release bot", html_url: null }, weeks: [{ w: sunday, a: 2, d: 0, c: 1 }] },
     { author: { login: "claude", html_url: "https://github.com/claude" }, weeks: [{ w: sunday, a: 3, d: 0, c: 1 }] },
     { author: { login: "Real Person", html_url: null }, weeks: [{ w: sunday, a: 1, d: 0, c: 1 }] },
+    { author: null, weeks: [{ w: sunday, a: 7, d: -1, c: 1 }] },
   ]];
   const data = aggregateActivity(filtered, stats, new Date("2026-12-20T12:00:00Z"));
 
   assert.equal(data.summary.publicProjects, 1);
   assert.equal(data.summary.activeProjects, 1);
-  assert.equal(data.summary.commits, 8);
+  assert.equal(data.summary.commits, 9);
   assert.equal(data.summary.contributors, 1);
-  assert.equal(data.summary.additions, 131);
-  assert.equal(data.summary.deletions, 32);
+  assert.equal(data.summary.additions, 138);
+  assert.equal(data.summary.deletions, 33);
   assert.equal(data.topContributors[0].login, "alice");
   assert.equal(data.topRepositories[0].name, "alpha");
+});
+
+test("does not publish incomplete line totals for repositories with 10,000 commits", () => {
+  const filtered = filterRepositories(repositories);
+  const sunday = Date.UTC(2026, 11, 20) / 1_000;
+  const stats = [[{
+    total: 10_000,
+    author: { login: "alice", html_url: "https://github.com/alice" },
+    weeks: [{ w: sunday, a: 0, d: 0, c: 4 }],
+  }]];
+  const data = aggregateActivity(filtered, stats, new Date("2026-12-20T12:00:00Z"));
+
+  assert.equal(data.summary.commits, 4);
+  assert.equal(data.summary.additions, null);
+  assert.equal(data.summary.deletions, null);
+  assert.equal(data.summary.linesChanged, null);
+  assert.deepEqual(data.lineMetrics.unavailableForRepositories, ["alpha"]);
+  assert.match(renderActivity(data), /Line totals unavailable/);
 });
 
 test("renders accessible SVG dashboards without invalid values", () => {
@@ -53,6 +72,16 @@ test("renders accessible SVG dashboards without invalid values", () => {
     assert.match(svg, /<title/);
     assert.doesNotMatch(svg, /NaN|Infinity/);
   }
+});
+
+test("truncates long leaderboard labels without losing the full label", () => {
+  const data = aggregateActivity([], [], new Date("2026-12-20T12:00:00Z"));
+  data.topRepositories = [{ name: "project-with-a-very-long-name", commits: 10 }];
+  const svg = renderLeaderboard(data);
+
+  assert.match(svg, /project-with-a-…/);
+  assert.match(svg, /<title>project-with-a-very-long-name<\/title>/);
+  assert.doesNotMatch(svg, />project-with-a-very-long-name<title>/);
 });
 
 test("replaces only the generated README block", () => {
